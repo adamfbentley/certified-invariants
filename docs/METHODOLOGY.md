@@ -20,6 +20,12 @@ caused a documented failure. The failure references are parent-repo reports.
    (This caught a KDE self-inclusion bias and a leaked-label bug in the
    parent project.)
 
+   A finite-sample point estimate above a ceiling therefore triggers an audit;
+   it is never clipped. Near q=1, adjudication follows the replicated protocol
+   in `CERTIFICATE_TIERS.md`: a bootstrap lower 95% endpoint above the exact
+   ceiling fails. This rule was frozen only after the exact-score positive
+   control demonstrated nominal point overshoot with correct interval coverage.
+
 4. **Invariant-based optimizer checks.** Adversarial/min-max optimizations
    must satisfy nesting and monotonicity invariants (larger class ⇒ larger
    confusion; more atoms ⇒ no worse). Violations = under-convergence: fix
@@ -38,8 +44,10 @@ caused a documented failure. The failure references are parent-repo reports.
 
 7. **No priority/novelty language without a logged literature pass**
    (queries + dates + not-found statements). The parent retired its own
-   "first minimax bound" claim; this project claims a structured ambiguity
-   set and an exact-ceiling testbed, not new statistics.
+   "first minimax bound" claim. TopoFisher also precludes broad priority on an
+   exact-ceiling GRF benchmark. This project evaluates the narrower combination
+   of structured physical shift, nuisance-adjusted conditional-score
+   certification, and paired nonlocal floors; it does not claim new statistics.
 
 8. **Every claim is a fraction of a computed ceiling** (or a floor-relative
    statement). If a result can't be stated that way, it isn't ready.

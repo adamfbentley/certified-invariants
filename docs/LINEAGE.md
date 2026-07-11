@@ -56,9 +56,13 @@ bug history) is documented in the parent repo if ever needed.
 
 ## Known debts inherited
 
-- Two mandatory unread near-neighbour papers: arXiv 2601.22751
-  (Müntz–Szász networks: exponent identifiability) and arXiv 2605.08541
-  (scaling-law identifiability via Jacobian geometry). Read before writing
-  any objective or novelty sentence.
+- Two mandatory near-neighbour papers. STATUS 2026-07-11: arXiv
+  2601.22751 (Müntz–Szász networks) READ and DISCHARGED — no contact with
+  this project's claims; see docs/literature/overlap_2601.22751.md.
+  arXiv 2605.08541 ("scaling-law identifiability via Jacobian geometry")
+  READ and DISCHARGED — the recorded ID was correct; the application is LLM
+  scaling laws and the relevant contact is Jacobian identifiability. See
+  docs/literature/overlap_2605.08541.md. The later TopoFisher audit forced a
+  separate material repositioning; see overlap_2605.07720.md.
 - The exp81 headroom flaw (above) — Stage 0.
 - Literature gap re-verification (audit was 2026-07-04, web-grade).
