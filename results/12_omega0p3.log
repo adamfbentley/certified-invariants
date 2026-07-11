@@ -1,0 +1,36 @@
+omega=0.3 replicate=0: q=1.0101263558440907
+omega=0.3 replicate=1: q=0.9920040692447385
+omega=0.3 replicate=2: q=0.9964331850347451
+omega=0.3 replicate=3: q=0.9923024227131237
+omega=0.3 replicate=4: q=1.0059882000056122
+omega=0.3 replicate=5: q=1.005767082701622
+omega=0.3 replicate=6: q=0.9903301081143826
+omega=0.3 replicate=7: q=1.0047517170824942
+{
+  "experiment": "12_exact_score_positive_control",
+  "omega": 0.3,
+  "population_information_fraction": 1.0,
+  "replicates": 8,
+  "samples_per_replicate": 30000,
+  "information_fraction": 0.9997801525445678,
+  "full_effective_information": 37.92112527936388,
+  "induced_effective_information": 37.91278841646408,
+  "bootstrap_valid_fraction": 1.0,
+  "bootstrap_lower_95": 37.717474028179296,
+  "bootstrap_upper_95": 38.10747381345353,
+  "interval_covers_exact": true,
+  "mean_eigenvalues": [
+    0.23069382455031634,
+    566.3207130745656,
+    1431.3838310685437
+  ],
+  "relative_fisher_matrix_error": 0.002768550943263369,
+  "relative_cross_prediction_disagreement": 3.85563006526087e-10,
+  "cell_checks": {
+    "mean_psd": true,
+    "bootstrap_valid_at_least_99pct": true,
+    "q_within_5pct_of_one": true,
+    "fisher_matrix_error_below_3pct": true,
+    "interval_covers_exact": true
+  }
+}

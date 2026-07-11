@@ -1,0 +1,25 @@
+{
+  "experiment": "06_raw_score_representation",
+  "valid_certificate_count": 5,
+  "information_fraction_mean": 0.05005402939996684,
+  "information_fraction_sem": 0.01469266371776735,
+  "gates": {
+    "G-06-1": {
+      "pass": true,
+      "criterion": "five finite seeds"
+    },
+    "G-06-2": {
+      "pass": true,
+      "criterion": "all certificates PSD/nonleaking"
+    },
+    "G-06-3": {
+      "pass": true,
+      "criterion": "all matrix disagreements <10%"
+    },
+    "G-06-4": {
+      "pass": true,
+      "criterion": "mean q exceeds valid Experiment-05 mean"
+    }
+  },
+  "pass": true
+}

@@ -1,0 +1,12 @@
+{
+  "experiment": "10_failed_seed_resolution_aggregate",
+  "resolved_cells": [
+    0.3,
+    1.5,
+    2.5
+  ],
+  "unresolved_cells": [],
+  "all_failed_seeds_resolved": true,
+  "pass": true,
+  "claim_disposition": "failed_seed_models_resolved_at_tier2_without_rewriting_tier1_failure"
+}

@@ -1,0 +1,313 @@
+{
+  "experiment": "11_tiered_cross_omega_scorecard",
+  "tier_definitions": {
+    "tier1": "one independent 12,000-sample cross-fitted certificate",
+    "tier2": "mean of eight independent 30,000-sample certificates with 10,000 replicate bootstraps"
+  },
+  "model_records": [
+    {
+      "omega": 0.3,
+      "seed": 0,
+      "tier": 1,
+      "information_fraction": 0.017161176419004165,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 0.3,
+      "seed": 1,
+      "tier": 1,
+      "information_fraction": 0.03086155941523115,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 0.3,
+      "seed": 2,
+      "tier": 2,
+      "information_fraction": 0.029008460711589898,
+      "bootstrap_valid_fraction": 1.0,
+      "induced_information_bootstrap_lower_95": 0.9237881127339833,
+      "induced_information_bootstrap_upper_95": 1.2717100531288565,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 0.3,
+      "seed": 3,
+      "tier": 1,
+      "information_fraction": 0.03658097026608155,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 0.3,
+      "seed": 4,
+      "tier": 1,
+      "information_fraction": 0.04798880063853104,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 0.5,
+      "seed": 0,
+      "tier": 1,
+      "information_fraction": 0.02282698333462584,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 0.5,
+      "seed": 1,
+      "tier": 1,
+      "information_fraction": 0.03257386000649328,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 0.5,
+      "seed": 2,
+      "tier": 1,
+      "information_fraction": 0.04494351427782385,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 0.5,
+      "seed": 3,
+      "tier": 1,
+      "information_fraction": 0.06406813282786669,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 0.5,
+      "seed": 4,
+      "tier": 1,
+      "information_fraction": 0.041510081479091875,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 1.0,
+      "seed": 0,
+      "tier": 1,
+      "information_fraction": 0.07138349336492004,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 1.0,
+      "seed": 1,
+      "tier": 1,
+      "information_fraction": 0.050815846697091493,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 1.0,
+      "seed": 2,
+      "tier": 1,
+      "information_fraction": 0.00019590112908116658,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 1.0,
+      "seed": 3,
+      "tier": 1,
+      "information_fraction": 0.04168178966149988,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 1.0,
+      "seed": 4,
+      "tier": 1,
+      "information_fraction": 0.08619311614724164,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 1.5,
+      "seed": 0,
+      "tier": 1,
+      "information_fraction": 0.04350490843589908,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 1.5,
+      "seed": 1,
+      "tier": 2,
+      "information_fraction": 0.02908614031046119,
+      "bootstrap_valid_fraction": 0.9977,
+      "induced_information_bootstrap_lower_95": 3.2130501290472013,
+      "induced_information_bootstrap_upper_95": 17.04321438513311,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 1.5,
+      "seed": 2,
+      "tier": 1,
+      "information_fraction": 0.003910265182011051,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 1.5,
+      "seed": 3,
+      "tier": 1,
+      "information_fraction": 0.017509899949799585,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 1.5,
+      "seed": 4,
+      "tier": 1,
+      "information_fraction": 0.00814893332554193,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 2.5,
+      "seed": 0,
+      "tier": 2,
+      "information_fraction": 0.039094822762921824,
+      "bootstrap_valid_fraction": 0.9132,
+      "induced_information_bootstrap_lower_95": 2.4924530643850744,
+      "induced_information_bootstrap_upper_95": 44.484121448268525,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 2.5,
+      "seed": 1,
+      "tier": 1,
+      "information_fraction": 0.10759914658129446,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 2.5,
+      "seed": 2,
+      "tier": 1,
+      "information_fraction": 0.03660944751205782,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 2.5,
+      "seed": 3,
+      "tier": 1,
+      "information_fraction": 0.07969770720192379,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    },
+    {
+      "omega": 2.5,
+      "seed": 4,
+      "tier": 1,
+      "information_fraction": 0.0632270671782654,
+      "bootstrap_valid_fraction": null,
+      "data_processing_violation": false
+    }
+  ],
+  "cells": [
+    {
+      "omega": 0.3,
+      "certificate_count": 5,
+      "tier1_count": 4,
+      "tier2_count": 1,
+      "information_fraction_mean": 0.032320193490087565,
+      "information_fraction_sem": 0.005032645698978867,
+      "analytic_principal_angle_degrees": 9.666474840438786,
+      "analytic_effective_information": 37.92112527936388,
+      "analytic_nuisance_retained_fraction": 0.028194638413704426,
+      "mean_induced_effective_information": 1.2256181063908913,
+      "mean_fraction_of_raw_alpha_information": 0.0009112561689139826
+    },
+    {
+      "omega": 0.5,
+      "certificate_count": 5,
+      "tier1_count": 5,
+      "tier2_count": 0,
+      "information_fraction_mean": 0.04118451438518031,
+      "information_fraction_sem": 0.006888535338724996,
+      "analytic_principal_angle_degrees": 14.983722186857184,
+      "analytic_effective_information": 89.90537897358308,
+      "analytic_nuisance_retained_fraction": 0.06684531729828883,
+      "mean_induced_effective_information": 3.70270937364262,
+      "mean_fraction_of_raw_alpha_information": 0.0027529919318533182
+    },
+    {
+      "omega": 1.0,
+      "certificate_count": 5,
+      "tier1_count": 5,
+      "tier2_count": 0,
+      "information_fraction_mean": 0.05005402939996684,
+      "information_fraction_sem": 0.01469266371776735,
+      "analytic_principal_angle_degrees": 25.11903392134518,
+      "analytic_effective_information": 242.3653629213095,
+      "analytic_nuisance_retained_fraction": 0.18020044819954764,
+      "mean_induced_effective_information": 12.131363001196858,
+      "mean_fraction_of_raw_alpha_information": 0.009019758532067358
+    },
+    {
+      "omega": 1.5,
+      "certificate_count": 5,
+      "tier1_count": 4,
+      "tier2_count": 1,
+      "information_fraction_mean": 0.020432029440742565,
+      "information_fraction_sem": 0.007209831361511553,
+      "analytic_principal_angle_degrees": 32.150273750177696,
+      "analytic_effective_information": 380.8633933539868,
+      "analytic_nuisance_retained_fraction": 0.2831747629197007,
+      "mean_induced_effective_information": 7.781812065909774,
+      "mean_fraction_of_raw_alpha_information": 0.00578583509285062
+    },
+    {
+      "omega": 2.5,
+      "certificate_count": 5,
+      "tier1_count": 4,
+      "tier2_count": 1,
+      "information_fraction_mean": 0.06524563824729265,
+      "information_fraction_sem": 0.013248873847899008,
+      "analytic_principal_angle_degrees": 41.22804072298689,
+      "analytic_effective_information": 584.1998647515586,
+      "analytic_nuisance_retained_fraction": 0.4343569402717241,
+      "mean_induced_effective_information": 38.11649303969749,
+      "mean_fraction_of_raw_alpha_information": 0.028339895795169812
+    }
+  ],
+  "descriptive_spearman": {
+    "principal_angle_vs_mean_q": {
+      "rho": 0.39999999999999997,
+      "pvalue": 0.5046315754686912
+    },
+    "principal_angle_vs_mean_induced_information": {
+      "rho": 0.8999999999999998,
+      "pvalue": 0.03738607346849875
+    },
+    "status": "descriptive_not_discovery_claim"
+  },
+  "gates": {
+    "G-11-1": {
+      "pass": true,
+      "criterion": "all 25 frozen model/seed cells have a valid certificate tier"
+    },
+    "G-11-2": {
+      "pass": true,
+      "criterion": "every Tier-2 certificate has >=90% valid bootstrap means"
+    },
+    "G-11-3": {
+      "pass": true,
+      "criterion": "every certified q lies in [0,1] without clipping"
+    },
+    "G-11-4": {
+      "pass": true,
+      "criterion": "no certified model violates data processing"
+    }
+  },
+  "pass": true,
+  "claim_boundary": "all_25_models_certified_under_tiered_protocol; uniform_tier1_protocol_failed"
+}

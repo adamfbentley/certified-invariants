@@ -1,0 +1,58 @@
+{
+  "experiment": "10_failed_seed_resolution",
+  "omega": 1.5,
+  "failed_experiment_08_seed": 1,
+  "training_configuration": {
+    "steps": 600,
+    "batch_size": 64,
+    "bottleneck_dim": 3,
+    "mean_last_100_loss": 0.8347071540355683
+  },
+  "certificate_configuration": {
+    "independent_replicates": 8,
+    "samples_per_replicate": 30000,
+    "bootstrap_draws": 10000
+  },
+  "replicate_information_fractions": [
+    0.010323040284979837,
+    0.038653098736540846,
+    0.008211615824437142,
+    0.04643578444535067,
+    0.014732613298424553,
+    0.04316135128847797,
+    null,
+    null
+  ],
+  "replicate_minimum_eigenvalues": [
+    0.002769764400300337,
+    0.009997767275137487,
+    0.003477227519106117,
+    0.02075105009261544,
+    0.003369670537138205,
+    0.010796631049693172,
+    -0.0020865126558142605,
+    -0.0038859123576364613
+  ],
+  "mean_eigenvalues": [
+    0.008811047686048663,
+    5.346256130085687,
+    406.91016170836303
+  ],
+  "full_effective_information": 380.8633933539868,
+  "induced_effective_information": 11.077846098212433,
+  "information_fraction": 0.02908614031046119,
+  "bootstrap_valid_fraction": 0.9977,
+  "bootstrap_invalid_count": 23,
+  "bootstrap_median": 10.46385151973766,
+  "bootstrap_lower_95": 3.2130501290472013,
+  "bootstrap_upper_95": 17.04321438513311,
+  "relative_matrix_disagreement": 0.0012541595300451253,
+  "gates": {
+    "mean_positive_definite": true,
+    "bootstrap_valid_fraction_at_least_90pct": true,
+    "no_data_processing_violation": true,
+    "matrix_disagreement_below_10pct": true
+  },
+  "pass": true,
+  "disposition": "RESOLVED_AS_FINITE_SAMPLE"
+}

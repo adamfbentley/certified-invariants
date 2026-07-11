@@ -1,0 +1,123 @@
+{
+  "experiment": "08_cross_omega_raw_score",
+  "frozen_configuration": {
+    "point": {
+      "alpha": 0.5,
+      "log_amplitude": 0.0,
+      "correction": 0.1
+    },
+    "correction_bound": 0.25,
+    "bottleneck_dim": 3,
+    "training_steps": 600,
+    "batch_size": 64,
+    "certificate_n": 12000,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "cells": [
+    {
+      "omega": 0.3,
+      "valid_certificate_count": 4,
+      "information_fraction_mean": 0.033148126684711975,
+      "information_fraction_sem": 0.006408594406041714,
+      "analytic": {
+        "raw_alpha_information": 1344.9764711623948,
+        "effective_alpha_information": 37.92112527936388,
+        "nuisance_retained_fraction": 0.028194638413704426,
+        "principal_angle_degrees": 9.666474840438786,
+        "fisher_condition_number": 6218.8160238949695
+      },
+      "gates": {
+        "finite": true,
+        "all_five_psd_nonleaking": false,
+        "valid_matrix_disagreement_below_10pct": true
+      },
+      "pass": false
+    },
+    {
+      "omega": 0.5,
+      "valid_certificate_count": 5,
+      "information_fraction_mean": 0.04118451438518031,
+      "information_fraction_sem": 0.006888535338724996,
+      "analytic": {
+        "raw_alpha_information": 1344.9764711623948,
+        "effective_alpha_information": 89.90537897358308,
+        "nuisance_retained_fraction": 0.06684531729828883,
+        "principal_angle_degrees": 14.983722186857184,
+        "fisher_condition_number": 1379.0447287904938
+      },
+      "gates": {
+        "finite": true,
+        "all_five_psd_nonleaking": true,
+        "valid_matrix_disagreement_below_10pct": true
+      },
+      "pass": true
+    },
+    {
+      "omega": 1.0,
+      "valid_certificate_count": 5,
+      "information_fraction_mean": 0.05005402939996684,
+      "information_fraction_sem": 0.01469266371776735,
+      "analytic": {
+        "raw_alpha_information": 1344.9764711623948,
+        "effective_alpha_information": 242.3653629213095,
+        "nuisance_retained_fraction": 0.18020044819954764,
+        "principal_angle_degrees": 25.11903392134518,
+        "fisher_condition_number": 286.08247375564287
+      },
+      "gates": {
+        "finite": true,
+        "all_five_psd_nonleaking": true,
+        "valid_matrix_disagreement_below_10pct": true
+      },
+      "pass": true
+    },
+    {
+      "omega": 1.5,
+      "valid_certificate_count": 4,
+      "information_fraction_mean": 0.01826850172331291,
+      "information_fraction_sem": 0.008878890328315165,
+      "analytic": {
+        "raw_alpha_information": 1344.9764711623948,
+        "effective_alpha_information": 380.8633933539868,
+        "nuisance_retained_fraction": 0.2831747629197007,
+        "principal_angle_degrees": 32.150273750177696,
+        "fisher_condition_number": 154.61952689220294
+      },
+      "gates": {
+        "finite": true,
+        "all_five_psd_nonleaking": false,
+        "valid_matrix_disagreement_below_10pct": true
+      },
+      "pass": false
+    },
+    {
+      "omega": 2.5,
+      "valid_certificate_count": 4,
+      "information_fraction_mean": 0.07178334211838537,
+      "information_fraction_sem": 0.014876776439103652,
+      "analytic": {
+        "raw_alpha_information": 1344.9764711623948,
+        "effective_alpha_information": 584.1998647515586,
+        "nuisance_retained_fraction": 0.4343569402717241,
+        "principal_angle_degrees": 41.22804072298689,
+        "fisher_condition_number": 98.2812326700681
+      },
+      "gates": {
+        "finite": true,
+        "all_five_psd_nonleaking": false,
+        "valid_matrix_disagreement_below_10pct": true
+      },
+      "pass": false
+    }
+  ],
+  "descriptive_principal_angle_spearman_rho": 0.39999999999999997,
+  "descriptive_principal_angle_spearman_pvalue": 0.5046315754686912,
+  "correlation_status": "descriptive_not_discovery_claim",
+  "pass": false
+}

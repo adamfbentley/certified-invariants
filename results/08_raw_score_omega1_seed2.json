@@ -1,0 +1,18 @@
+{
+  "omega": 1.0,
+  "seed": 2,
+  "configuration_source": "Experiment 06 exact reuse",
+  "training": {
+    "initial_loss": 1.2774115800857544,
+    "final_loss": 0.662111222743988,
+    "mean_last_100": 0.8146343940496444
+  },
+  "certificate": {
+    "induced_effective_information": 0.047479648246451234,
+    "information_fraction": 0.00019590112908116658,
+    "prediction_information_fraction": 0.02723899291477939,
+    "minimum_eigenvalue": 0.00012374042435442018,
+    "relative_matrix_disagreement": 0.0028201653573119412,
+    "data_processing_violation": false
+  }
+}

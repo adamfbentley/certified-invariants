@@ -1,0 +1,32 @@
+{
+  "experiment": "05_score_representation",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "valid_certificate_count": 2,
+  "information_fraction_mean": 0.012209153739624183,
+  "information_fraction_sem": 0.009618284382451733,
+  "gates": {
+    "G-05-1": {
+      "pass": true,
+      "criterion": "five finite completed seeds"
+    },
+    "G-05-2": {
+      "pass": false,
+      "criterion": "all certificates PSD and nonleaking"
+    },
+    "G-05-3": {
+      "pass": true,
+      "criterion": "all matrix disagreements <10%"
+    },
+    "G-05-4": {
+      "pass": true,
+      "criterion": "mean information fraction >0.01"
+    }
+  },
+  "pass": false
+}

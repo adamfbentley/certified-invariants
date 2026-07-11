@@ -1,0 +1,33 @@
+{
+  "experiment": "09_release_validation",
+  "wheel_filename": "certified_invariants-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "3c453a072d12294a9de41b2ab26e55a184d0b4aea0905da2adf2c58cb8a7d7ae",
+  "wheel_member_count": 21,
+  "forbidden_members": [],
+  "smoke": {
+    "version": "0.1.0",
+    "task_count": 25,
+    "effective_information": 242.3653629213095
+  },
+  "gates": {
+    "G-09-1": {
+      "pass": true,
+      "criterion": "isolated wheel reports version 0.1.0"
+    },
+    "G-09-2": {
+      "pass": true,
+      "criterion": "isolated wheel exposes all 25 frozen tasks"
+    },
+    "G-09-3": {
+      "pass": true,
+      "criterion": "isolated analytic ceiling smoke test is positive"
+    },
+    "G-09-4": {
+      "pass": true,
+      "criterion": "wheel excludes experiments, results, tests, and legacy assets"
+    }
+  },
+  "pass": true,
+  "build_stdout_tail": "Processing c:\\users\\adamf\\desktop\\certified-invariants\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Getting requirements to build wheel: started\n  Getting requirements to build wheel: finished with status 'done'\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: certified-invariants\n  Building wheel for certified-invariants (pyproject.toml): started\n  Building wheel for certified-invariants (pyproject.toml): finished with status 'done'\n  Created wheel for certified-invariants: filename=certified_invariants-0.1.0-py3-none-any.whl size=44882 sha256=3c453a072d12294a9de41b2ab26e55a184d0b4aea0905da2adf2c58cb8a7d7ae\n  Stored in directory: c:\\users\\adamf\\appdata\\local\\pip\\cache\\wheels\\d3\\85\\72\\32ce29710cb5ce4b5e397b5f9578eea10680448d074a57c959\nSuccessfully built certified-invariants\n",
+  "install_stdout_tail": "Processing c:\\users\\adamf\\appdata\\local\\temp\\certinv-release-9a3_5xh0\\wheel\\certified_invariants-0.1.0-py3-none-any.whl\nInstalling collected packages: certified-invariants\nSuccessfully installed certified-invariants-0.1.0\n"
+}

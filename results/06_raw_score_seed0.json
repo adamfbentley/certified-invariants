@@ -1,0 +1,16 @@
+{
+  "seed": 0,
+  "training": {
+    "initial_loss": 1.1020300388336182,
+    "final_loss": 0.7581219673156738,
+    "mean_last_100": 0.8183727663755417
+  },
+  "certificate": {
+    "induced_effective_information": 17.300886275979735,
+    "information_fraction": 0.07138349336492004,
+    "prediction_information_fraction": 0.08624495665272612,
+    "minimum_eigenvalue": 0.06626879587715262,
+    "relative_matrix_disagreement": 0.0038380468782021364,
+    "data_processing_violation": false
+  }
+}

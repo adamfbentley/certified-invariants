@@ -1,0 +1,169 @@
+{
+  "experiment": "12_exact_score_positive_control_aggregate",
+  "cells": [
+    {
+      "experiment": "12_exact_score_positive_control",
+      "omega": 0.3,
+      "population_information_fraction": 1.0,
+      "replicates": 8,
+      "samples_per_replicate": 30000,
+      "information_fraction": 0.9997801525445678,
+      "full_effective_information": 37.92112527936388,
+      "induced_effective_information": 37.91278841646408,
+      "bootstrap_valid_fraction": 1.0,
+      "bootstrap_lower_95": 37.717474028179296,
+      "bootstrap_upper_95": 38.10747381345353,
+      "interval_covers_exact": true,
+      "mean_eigenvalues": [
+        0.23069382455031634,
+        566.3207130745656,
+        1431.3838310685437
+      ],
+      "relative_fisher_matrix_error": 0.002768550943263369,
+      "relative_cross_prediction_disagreement": 3.85563006526087e-10,
+      "cell_checks": {
+        "mean_psd": true,
+        "bootstrap_valid_at_least_99pct": true,
+        "q_within_5pct_of_one": true,
+        "fisher_matrix_error_below_3pct": true,
+        "interval_covers_exact": true
+      }
+    },
+    {
+      "experiment": "12_exact_score_positive_control",
+      "omega": 0.5,
+      "population_information_fraction": 1.0,
+      "replicates": 8,
+      "samples_per_replicate": 30000,
+      "information_fraction": 1.0002870076553247,
+      "full_effective_information": 89.90537897358308,
+      "induced_effective_information": 89.93118250560337,
+      "bootstrap_valid_fraction": 1.0,
+      "bootstrap_lower_95": 89.06779149074366,
+      "bootstrap_upper_95": 90.69113703018361,
+      "interval_covers_exact": true,
+      "mean_eigenvalues": [
+        1.042107657070625,
+        510.251011284388,
+        1442.3654034166725
+      ],
+      "relative_fisher_matrix_error": 0.0033896960599699303,
+      "relative_cross_prediction_disagreement": 3.878555916216883e-10,
+      "cell_checks": {
+        "mean_psd": true,
+        "bootstrap_valid_at_least_99pct": true,
+        "q_within_5pct_of_one": true,
+        "fisher_matrix_error_below_3pct": true,
+        "interval_covers_exact": true
+      }
+    },
+    {
+      "experiment": "12_exact_score_positive_control",
+      "omega": 1.0,
+      "population_information_fraction": 1.0,
+      "replicates": 8,
+      "samples_per_replicate": 30000,
+      "information_fraction": 1.000650687467042,
+      "full_effective_information": 242.3653629213095,
+      "induced_effective_information": 242.5230670254075,
+      "bootstrap_valid_fraction": 1.0,
+      "bootstrap_lower_95": 241.1398495323508,
+      "bootstrap_upper_95": 243.95980738366575,
+      "interval_covers_exact": true,
+      "mean_eigenvalues": [
+        4.999988522952961,
+        447.1728488038375,
+        1427.9300910567504
+      ],
+      "relative_fisher_matrix_error": 0.002388915144473826,
+      "relative_cross_prediction_disagreement": 3.923533832172644e-10,
+      "cell_checks": {
+        "mean_psd": true,
+        "bootstrap_valid_at_least_99pct": true,
+        "q_within_5pct_of_one": true,
+        "fisher_matrix_error_below_3pct": true,
+        "interval_covers_exact": true
+      }
+    },
+    {
+      "experiment": "12_exact_score_positive_control",
+      "omega": 1.5,
+      "population_information_fraction": 1.0,
+      "replicates": 8,
+      "samples_per_replicate": 30000,
+      "information_fraction": 1.001582813110108,
+      "full_effective_information": 380.8633933539868,
+      "induced_effective_information": 381.4662289261478,
+      "bootstrap_valid_fraction": 1.0,
+      "bootstrap_lower_95": 379.73661055369496,
+      "bootstrap_upper_95": 383.3352449454824,
+      "interval_covers_exact": true,
+      "mean_eigenvalues": [
+        9.198431290960084,
+        419.1622492452675,
+        1411.9439322551239
+      ],
+      "relative_fisher_matrix_error": 0.003755106090534275,
+      "relative_cross_prediction_disagreement": 3.9685758636796504e-10,
+      "cell_checks": {
+        "mean_psd": true,
+        "bootstrap_valid_at_least_99pct": true,
+        "q_within_5pct_of_one": true,
+        "fisher_matrix_error_below_3pct": true,
+        "interval_covers_exact": true
+      }
+    },
+    {
+      "experiment": "12_exact_score_positive_control",
+      "omega": 2.5,
+      "population_information_fraction": 1.0,
+      "replicates": 8,
+      "samples_per_replicate": 30000,
+      "information_fraction": 1.0004517714109398,
+      "full_effective_information": 584.1998647515586,
+      "induced_effective_information": 584.4637895487283,
+      "bootstrap_valid_fraction": 1.0,
+      "bootstrap_lower_95": 580.777109497686,
+      "bootstrap_upper_95": 588.114911518004,
+      "interval_covers_exact": true,
+      "mean_eigenvalues": [
+        14.223249133085302,
+        399.2761199456328,
+        1400.805422587469
+      ],
+      "relative_fisher_matrix_error": 0.0013920884815889658,
+      "relative_cross_prediction_disagreement": 4.0262898949421135e-10,
+      "cell_checks": {
+        "mean_psd": true,
+        "bootstrap_valid_at_least_99pct": true,
+        "q_within_5pct_of_one": true,
+        "fisher_matrix_error_below_3pct": true,
+        "interval_covers_exact": true
+      }
+    }
+  ],
+  "gates": {
+    "G-12-1": {
+      "pass": true,
+      "criterion": "all replicate-mean score matrices are positive definite"
+    },
+    "G-12-2": {
+      "pass": true,
+      "criterion": "every cell has >=99% valid bootstrap Schur complements"
+    },
+    "G-12-3": {
+      "pass": true,
+      "criterion": "every estimated q lies within 5% of the exact value one"
+    },
+    "G-12-4": {
+      "pass": true,
+      "criterion": "every mean induced matrix is within 3% of exact Fisher"
+    },
+    "G-12-5": {
+      "pass": true,
+      "criterion": "at least 4/5 bootstrap 95% intervals cover exact Ieff"
+    }
+  },
+  "pass": true,
+  "disposition": "certificate_pipeline_validated_at_known_ceiling"
+}

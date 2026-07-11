@@ -1,0 +1,66 @@
+omega=2.5 replicate=0: q=None eig=-0.0049499
+omega=2.5 replicate=1: q=0.04146800872330479 eig=0.00503079
+omega=2.5 replicate=2: q=None eig=-0.00816005
+omega=2.5 replicate=3: q=0.016645789133800458 eig=0.00361095
+omega=2.5 replicate=4: q=0.1970562270951067 eig=-0.00974888
+omega=2.5 replicate=5: q=None eig=-0.00276101
+omega=2.5 replicate=6: q=0.05950141299609898 eig=0.00971961
+omega=2.5 replicate=7: q=0.43827197406902235 eig=-0.00312493
+{
+  "experiment": "10_failed_seed_resolution",
+  "omega": 2.5,
+  "failed_experiment_08_seed": 0,
+  "training_configuration": {
+    "steps": 600,
+    "batch_size": 64,
+    "bottleneck_dim": 3,
+    "mean_last_100_loss": 0.841370335817337
+  },
+  "certificate_configuration": {
+    "independent_replicates": 8,
+    "samples_per_replicate": 30000,
+    "bootstrap_draws": 10000
+  },
+  "replicate_information_fractions": [
+    null,
+    0.04146800872330479,
+    null,
+    0.016645789133800458,
+    0.1970562270951067,
+    null,
+    0.05950141299609898,
+    0.43827197406902235
+  ],
+  "replicate_minimum_eigenvalues": [
+    -0.004949904873565379,
+    0.005030788263206243,
+    -0.008160047684672385,
+    0.003610948102650666,
+    -0.009748879250341888,
+    -0.002761007040840365,
+    0.009719608338115712,
+    -0.003124926457610529
+  ],
+  "mean_eigenvalues": [
+    0.003951404736645642,
+    3.639100064935366,
+    464.19624720520096
+  ],
+  "full_effective_information": 584.1998647515586,
+  "induced_effective_information": 22.839190170585084,
+  "information_fraction": 0.039094822762921824,
+  "bootstrap_valid_fraction": 0.9132,
+  "bootstrap_invalid_count": 868,
+  "bootstrap_median": 22.670097159221456,
+  "bootstrap_lower_95": 2.4924530643850744,
+  "bootstrap_upper_95": 44.484121448268525,
+  "relative_matrix_disagreement": 0.0012176393318756847,
+  "gates": {
+    "mean_positive_definite": true,
+    "bootstrap_valid_fraction_at_least_90pct": true,
+    "no_data_processing_violation": true,
+    "matrix_disagreement_below_10pct": true
+  },
+  "pass": true,
+  "disposition": "RESOLVED_AS_FINITE_SAMPLE"
+}

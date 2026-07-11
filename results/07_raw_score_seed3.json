@@ -1,0 +1,8 @@
+{
+  "seed": 3,
+  "mean_last_100_loss": 0.6489180970191956,
+  "information_fraction": 0.053853647817071554,
+  "minimum_eigenvalue": 0.04864064598444003,
+  "relative_matrix_disagreement": 0.0020259450507118756,
+  "data_processing_violation": false
+}

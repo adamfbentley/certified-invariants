@@ -1,0 +1,19 @@
+{
+  "omega": 0.5,
+  "seed": 4,
+  "configuration_source": "Experiment 08",
+  "training": {
+    "initial_loss": 1.1082489490509033,
+    "final_loss": 0.9033295512199402,
+    "mean_last_100": 0.7866949361562728
+  },
+  "certificate": {
+    "full_effective_information": 89.90537897358308,
+    "induced_effective_information": 3.731979606602067,
+    "information_fraction": 0.041510081479091875,
+    "prediction_information_fraction": 0.06421128167846006,
+    "minimum_eigenvalue": 0.014359057884676311,
+    "relative_matrix_disagreement": 0.003178792401793108,
+    "data_processing_violation": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "experiment": "12_exact_score_positive_control",
+  "omega": 0.5,
+  "population_information_fraction": 1.0,
+  "replicates": 8,
+  "samples_per_replicate": 30000,
+  "information_fraction": 1.0002870076553247,
+  "full_effective_information": 89.90537897358308,
+  "induced_effective_information": 89.93118250560337,
+  "bootstrap_valid_fraction": 1.0,
+  "bootstrap_lower_95": 89.06779149074366,
+  "bootstrap_upper_95": 90.69113703018361,
+  "interval_covers_exact": true,
+  "mean_eigenvalues": [
+    1.042107657070625,
+    510.251011284388,
+    1442.3654034166725
+  ],
+  "relative_fisher_matrix_error": 0.0033896960599699303,
+  "relative_cross_prediction_disagreement": 3.878555916216883e-10,
+  "cell_checks": {
+    "mean_psd": true,
+    "bootstrap_valid_at_least_99pct": true,
+    "q_within_5pct_of_one": true,
+    "fisher_matrix_error_below_3pct": true,
+    "interval_covers_exact": true
+  }
+}

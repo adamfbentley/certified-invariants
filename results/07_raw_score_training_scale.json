@@ -1,0 +1,23 @@
+{
+  "experiment": "07_raw_score_training_scale",
+  "steps": 1200,
+  "information_fraction_mean": 0.06556027489280974,
+  "information_fraction_sem": 0.015832941237395665,
+  "reference_600_step_mean": 0.05005402939996684,
+  "gates": {
+    "G-07-1": {
+      "pass": false,
+      "criterion": "all certificates PSD/nonleaking"
+    },
+    "G-07-2": {
+      "pass": true,
+      "criterion": "all matrix disagreements <10%"
+    },
+    "G-07-3": {
+      "pass": true,
+      "criterion": "mean q exceeds 600-step reference"
+    }
+  },
+  "pass": false,
+  "training_budget_disposition": "600"
+}
