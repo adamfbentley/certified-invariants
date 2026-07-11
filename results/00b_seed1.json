@@ -1,0 +1,27 @@
+{
+  "experiment": "00b_G-00-4_historical_reproduction",
+  "seed": 1,
+  "configuration": {
+    "n_steps": 4000,
+    "batch_size": 256,
+    "n_test": 4000,
+    "torch_threads": 1,
+    "regime": "nu2=0"
+  },
+  "local_scales": {
+    "summary_delta_method": 0.047744413700749055,
+    "raw_fisher": 0.027267332659857594
+  },
+  "summary_mlp": {
+    "rmse": 0.0712614489342044,
+    "ratio_to_local_scale": 1.492560980659532,
+    "seconds": 59.912314891815186
+  },
+  "raw_cnn": {
+    "rmse": 0.030167291715725873,
+    "ratio_to_local_scale": 1.1063528689088662,
+    "seconds": 382.9880118370056
+  },
+  "total_seconds": 442.92223477363586,
+  "estimand_warning": "Prior-averaged RMSE divided by a local scale is a historical diagnostic, not an induced-information fraction."
+}

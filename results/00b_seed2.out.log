@@ -1,0 +1,2 @@
+seed=2 MLP rmse=0.072070300 ratio=1.509502 seconds=52.0
+seed=2 CNN rmse=0.028871290 ratio=1.058823 seconds=449.6

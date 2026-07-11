@@ -1,0 +1,119 @@
+{
+  "experiment": "00a_conditional_score_estimator_gate",
+  "configuration": {
+    "L": 64,
+    "mode_index_zero_based": 1,
+    "k": 0.19634954084936207,
+    "n_samples_per_replicate": 30000,
+    "n_independent_replicates": 8,
+    "cross_fitting_folds": 5,
+    "parameters": {
+      "alpha": 0.5,
+      "log_amplitude": 0.0,
+      "correction_ratio": 0.0,
+      "omega_fixed": 1.0
+    }
+  },
+  "analytic_information": {
+    "linear": 5.299848782428492,
+    "quadratic": 10.599697564856983,
+    "phase_null": 0.0,
+    "coarse_binary": 5.092656641656958
+  },
+  "replicates": [
+    {
+      "linear": 4.82941055483261,
+      "quadratic": 9.762138920946096,
+      "phase_null": -0.011314003437335766,
+      "coarse_binary": 5.1744658399708605
+    },
+    {
+      "linear": 5.753089292984927,
+      "quadratic": 10.77355240886006,
+      "phase_null": -0.008455905002016997,
+      "coarse_binary": 5.300904440979951
+    },
+    {
+      "linear": 5.457193389101476,
+      "quadratic": 10.472661342735483,
+      "phase_null": -0.006739182360245166,
+      "coarse_binary": 5.174050411469658
+    },
+    {
+      "linear": 5.307302495482321,
+      "quadratic": 10.19253395767766,
+      "phase_null": -0.005534036229028901,
+      "coarse_binary": 4.939353385902822
+    },
+    {
+      "linear": 5.654748040890952,
+      "quadratic": 10.877510193562069,
+      "phase_null": -0.012412765077489342,
+      "coarse_binary": 5.297584285798797
+    },
+    {
+      "linear": 4.9370421258791195,
+      "quadratic": 10.868781105572744,
+      "phase_null": 0.00122759574951683,
+      "coarse_binary": 5.047577675099677
+    },
+    {
+      "linear": 5.61245352486746,
+      "quadratic": 11.226402789440323,
+      "phase_null": 0.016240353778398345,
+      "coarse_binary": 5.2635538864970615
+    },
+    {
+      "linear": 4.941357264592811,
+      "quadratic": 10.233324484529188,
+      "phase_null": 0.0009581636392302457,
+      "coarse_binary": 5.333736138451257
+    }
+  ],
+  "estimates": {
+    "linear": {
+      "mean": 5.31157458607896,
+      "sem": 0.12916435133743814,
+      "min": 4.82941055483261,
+      "max": 5.753089292984927
+    },
+    "quadratic": {
+      "mean": 10.550863150415452,
+      "sem": 0.16749981206309672,
+      "min": 9.762138920946096,
+      "max": 11.226402789440323
+    },
+    "phase_null": {
+      "mean": -0.0032537223673713435,
+      "sem": 0.0033034299320684854,
+      "min": -0.012412765077489342,
+      "max": 0.016240353778398345
+    },
+    "coarse_binary": {
+      "mean": 5.191403258021261,
+      "sem": 0.048831381801034586,
+      "min": 4.939353385902822,
+      "max": 5.333736138451257
+    }
+  },
+  "relative_errors": {
+    "linear": 0.0022124789087085706,
+    "quadratic": 0.004607151679821508,
+    "coarse_binary": 0.019390000801659202
+  },
+  "gates": {
+    "G-00a-1": {
+      "pass": true,
+      "criterion": "linear and quadratic relative error < 5%"
+    },
+    "G-00a-2": {
+      "pass": true,
+      "criterion": "absolute phase-null mean < 3 SEM"
+    },
+    "G-00a-3": {
+      "pass": true,
+      "criterion": "coarse information <= fine information + 3 combined SEM"
+    }
+  },
+  "pass": true
+}
