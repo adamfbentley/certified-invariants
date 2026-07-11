@@ -1,0 +1,21 @@
+{
+  "experiment": "02d_certificate_doubled",
+  "trigger": "02c bootstrap valid fraction 0.8807",
+  "replicates": 16,
+  "samples_per_replicate": 30000,
+  "valid_fraction": 0.8749,
+  "invalid_count": 1251,
+  "induced_effective_information": 1.6420167204007612,
+  "full_effective_information": 242.3653629213095,
+  "information_fraction": 0.006774964461130061,
+  "bootstrap_median": 1.7817088045205765,
+  "bootstrap_lower_95": 0.15693625074683268,
+  "bootstrap_upper_95": 4.082892376796087,
+  "gate": {
+    "name": "G-02d-1",
+    "criterion": ">=90% valid bootstrap Schur complements with 16 replicates",
+    "pass": false
+  },
+  "pass": false,
+  "disposition": "CERTIFICATE_RETIRED"
+}

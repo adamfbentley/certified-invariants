@@ -1,0 +1,2 @@
+seed=3 bayes: worst5=0.022141 q=None matrix_diff=0.0046
+seed=3 minimax: worst5=0.025205 q=0.12827429049433603 matrix_diff=0.0026

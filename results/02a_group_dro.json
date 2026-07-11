@@ -1,0 +1,35 @@
+{
+  "experiment": "02a_group_dro_optimizer",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "worst_risk_mean": 0.060859255492687225,
+  "worst_risk_sem": 0.010400873608966544,
+  "worst_risk_cv": 0.3821450036934365,
+  "failed_hardmax_mean": 0.03798024542629719,
+  "bayes_mean": 0.021884897351264955,
+  "constant_baseline": 0.0225,
+  "gates": {
+    "G-02a-1": {
+      "pass": false,
+      "criterion": "mean worst risk below failed hard max"
+    },
+    "G-02a-2": {
+      "pass": false,
+      "criterion": "worst-risk CV <25%"
+    },
+    "G-02a-3": {
+      "pass": false,
+      "criterion": "mean worst MSE <= constant-.5 baseline 0.0225"
+    },
+    "G-02a-4": {
+      "pass": true,
+      "criterion": "fine-grid worst >=0.9 coarse-grid worst"
+    }
+  },
+  "pass": false
+}

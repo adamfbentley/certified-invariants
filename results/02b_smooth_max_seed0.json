@@ -1,0 +1,27 @@
+{
+  "seed": 0,
+  "temperature": 0.005,
+  "trace": {
+    "initial_loss": 0.2434980869293213,
+    "final_loss": 0.0190067570656538,
+    "mean_last_100": 0.01920727586373687
+  },
+  "risk_grid_3": {
+    "mean": 0.002294075319595221,
+    "worst": 0.002958535449579358,
+    "worst_point": {
+      "alpha": 0.5,
+      "log_amplitude": 0.0,
+      "correction": 0.25
+    }
+  },
+  "risk_grid_5": {
+    "mean": 0.013580767852254212,
+    "worst": 0.06341446936130524,
+    "worst_point": {
+      "alpha": 0.35,
+      "log_amplitude": -1.1512925,
+      "correction": 0.0
+    }
+  }
+}

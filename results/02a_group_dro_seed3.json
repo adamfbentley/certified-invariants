@@ -1,0 +1,32 @@
+{
+  "seed": 3,
+  "trace": {
+    "initial_loss": 0.7035729289054871,
+    "final_loss": 0.012788431718945503,
+    "mean_last_100": 0.028421488888561726
+  },
+  "adversary": {
+    "minimum_weight": 0.00011861453186318388,
+    "maximum_weight": 0.37144807999338036,
+    "effective_cell_count": 3.9390866236955993,
+    "entropy": 1.5733066789673642
+  },
+  "risk_grid_3": {
+    "mean": 0.010603406281141495,
+    "worst": 0.030238326638936996,
+    "worst_point": {
+      "alpha": 0.35,
+      "log_amplitude": 0.0,
+      "correction": -0.25
+    }
+  },
+  "risk_grid_5": {
+    "mean": 0.00983584395982325,
+    "worst": 0.038766611367464066,
+    "worst_point": {
+      "alpha": 0.35,
+      "log_amplitude": -1.1512925,
+      "correction": -0.25
+    }
+  }
+}

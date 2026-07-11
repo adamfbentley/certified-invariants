@@ -1,0 +1,82 @@
+{
+  "experiment": "02_summary_benchmark",
+  "task": {
+    "name": "fixed-omega-1-B-0.25",
+    "omega": 1.0,
+    "correction_bound": 0.25,
+    "alpha_interval": [
+      0.35,
+      0.65
+    ],
+    "log_amplitude_bound": 2.302585092994046,
+    "design": [
+      32,
+      48,
+      64,
+      96,
+      128,
+      192,
+      256
+    ],
+    "stress_test": false,
+    "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+    "k_reference": 3.117048960983623,
+    "parameter_names": [
+      "alpha",
+      "log_amplitude",
+      "correction"
+    ],
+    "omega_status": "fixed task coordinate",
+    "global_summary_likelihood": "simulation-estimated, not analytic"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "summaries": {
+    "bayes": {
+      "worst_risk_mean": 0.021884897351264955,
+      "worst_risk_sem": 0.0007745222564264181,
+      "worst_risk_cv": 0.07913605385751973,
+      "grid_mean_risk_mean": 0.007395150763122364,
+      "valid_certificate_count": 1,
+      "information_fraction_mean": 0.32879322922993565,
+      "information_fraction_sem": null
+    },
+    "minimax": {
+      "worst_risk_mean": 0.03798024542629719,
+      "worst_risk_sem": 0.006303631267742747,
+      "worst_risk_cv": 0.37112314208497627,
+      "grid_mean_risk_mean": 0.009240442648064345,
+      "valid_certificate_count": 3,
+      "information_fraction_mean": 0.052430101320814486,
+      "information_fraction_sem": 0.038008065834602915
+    }
+  },
+  "comparison": {
+    "minimax_minus_bayes_worst_risk": 0.016095348075032233,
+    "minimax_over_bayes_worst_risk": 1.7354545838937607
+  },
+  "gates": {
+    "G-02-1": {
+      "pass": true,
+      "criterion": "five finite completed seeds"
+    },
+    "G-02-2": {
+      "pass": true,
+      "criterion": "fine-grid worst risk >= 0.9 coarse-grid worst"
+    },
+    "G-02-3": {
+      "pass": false,
+      "criterion": "positive, nonleaking, <10% matrix-disagreement certificates"
+    },
+    "G-02-4": {
+      "pass": false,
+      "criterion": "worst-risk CV <25% in both regimes"
+    }
+  },
+  "pass": false
+}

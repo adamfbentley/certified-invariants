@@ -1,0 +1,38 @@
+{
+  "experiment": "02b_smooth_max_optimizer",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "worst_risk_mean": 0.05953544527292252,
+  "worst_risk_sem": 0.0020506591588580346,
+  "worst_risk_cv": 0.07701988717592763,
+  "hardmax_mean": 0.03798024542629719,
+  "group_dro_mean": 0.060859255492687225,
+  "bayes_mean": 0.021884897351264955,
+  "constant_baseline": 0.0225,
+  "gates": {
+    "G-02b-1": {
+      "pass": false,
+      "criterion": "mean worst risk below failed hard max"
+    },
+    "G-02b-2": {
+      "pass": true,
+      "criterion": "worst-risk CV <25%"
+    },
+    "G-02b-3": {
+      "pass": false,
+      "criterion": "mean worst MSE <= constant-.5 baseline"
+    },
+    "G-02b-4": {
+      "pass": true,
+      "criterion": "fine-grid worst >=0.9 coarse-grid worst"
+    }
+  },
+  "pass": false,
+  "fallback_triggered": true,
+  "fallback": "BAYES_TRAINING_PLUS_WORST_CASE_EVALUATION"
+}

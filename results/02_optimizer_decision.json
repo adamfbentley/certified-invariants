@@ -1,0 +1,28 @@
+{
+  "experiment": "02_optimizer_decision",
+  "attempts": {
+    "hard_max": {
+      "worst_risk": 0.03798024542629719,
+      "cv": 0.37112314208497627,
+      "pass": false
+    },
+    "group_dro": {
+      "worst_risk": 0.060859255492687225,
+      "cv": 0.3821450036934365,
+      "pass": false
+    },
+    "smooth_max": {
+      "worst_risk": 0.05953544527292252,
+      "cv": 0.07701988717592763,
+      "pass": false
+    }
+  },
+  "references": {
+    "bayes_trained_worst_risk": 0.021884897351264955,
+    "constant_half_worst_risk": 0.0225
+  },
+  "decision": "BAYES_TRAINING_PLUS_INDEPENDENT_WORST_CASE_EVALUATION",
+  "reason": "All three materially distinct minimax optimizers failed the constant-estimator and/or seed-stability gates; Bayes training was stable and slightly improved on the constant baseline.",
+  "future_minimax_training": "Requires a new algorithmic proposal and preregistration; no further learning-rate/temperature reruns belong to this series.",
+  "pass": true
+}

@@ -1,0 +1,45 @@
+{
+  "experiment": "02c_certificate_replication",
+  "model": "Bayes summary bottleneck seed 0",
+  "point": {
+    "alpha": 0.5,
+    "log_amplitude": 0.0,
+    "correction": 0.1,
+    "omega": 1.0
+  },
+  "independent_certificate_replicates": 8,
+  "samples_per_replicate": 30000,
+  "full_effective_information": 242.3653629213095,
+  "induced_effective_information": 2.6367446564688635,
+  "information_fraction": 0.010879214029130698,
+  "bootstrap_valid_fraction": 0.8807,
+  "bootstrap_invalid": 1193,
+  "bootstrap_median": 2.7630192280204824,
+  "bootstrap_lower_95": 0.23222848541952604,
+  "bootstrap_upper_95": 5.989278107202426,
+  "relative_matrix_disagreement": 0.001218750246610905,
+  "mean_eigenvalues": [
+    0.003442199787398215,
+    2.604531936011601,
+    364.27515131504754
+  ],
+  "gates": {
+    "G-02c-1": {
+      "pass": true,
+      "criterion": "replicate-mean matrix positive definite"
+    },
+    "G-02c-2": {
+      "pass": false,
+      "criterion": ">=90% valid bootstrap Schur complements"
+    },
+    "G-02c-3": {
+      "pass": true,
+      "criterion": "induced effective information <= exact full"
+    },
+    "G-02c-4": {
+      "pass": true,
+      "criterion": "cross/prediction mean matrix difference <10%"
+    }
+  },
+  "pass": false
+}

@@ -1,0 +1,133 @@
+{
+  "experiment": "02_summary_benchmark",
+  "seed": 4,
+  "task": {
+    "name": "fixed-omega-1-B-0.25",
+    "omega": 1.0,
+    "correction_bound": 0.25,
+    "alpha_interval": [
+      0.35,
+      0.65
+    ],
+    "log_amplitude_bound": 2.302585092994046,
+    "design": [
+      32,
+      48,
+      64,
+      96,
+      128,
+      192,
+      256
+    ],
+    "stress_test": false,
+    "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+    "k_reference": 3.117048960983623,
+    "parameter_names": [
+      "alpha",
+      "log_amplitude",
+      "correction"
+    ],
+    "omega_status": "fixed task coordinate",
+    "global_summary_likelihood": "simulation-estimated, not analytic"
+  },
+  "configuration": {
+    "bottleneck_dim": 3,
+    "n_steps": 1200,
+    "bayes_batch_size": 256,
+    "minimax_adversary_density": 3,
+    "minimax_samples_per_cell": 8,
+    "evaluation_samples_per_cell": 300,
+    "certificate_samples": 30000
+  },
+  "regimes": {
+    "bayes": {
+      "trace": {
+        "initial_loss": 0.46255436539649963,
+        "final_loss": 0.004744965583086014,
+        "mean_last_100": 0.005161397708579898,
+        "worst_cell_last": null
+      },
+      "risk_grid_3": {
+        "mean": 0.008985221071203274,
+        "worst": 0.02054344117641449,
+        "worst_point": {
+          "alpha": 0.65,
+          "log_amplitude": -2.3025851,
+          "correction": 0.25
+        }
+      },
+      "risk_grid_5": {
+        "mean": 0.007359164480585605,
+        "worst": 0.020638225600123405,
+        "worst_point": {
+          "alpha": 0.65,
+          "log_amplitude": -2.3025851,
+          "correction": 0.125
+        }
+      },
+      "certificate": {
+        "point": {
+          "alpha": 0.5,
+          "log_amplitude": 0.0,
+          "correction": 0.1
+        },
+        "omega": 1.0,
+        "full_effective_information": 242.3653629213095,
+        "induced_effective_information": null,
+        "information_fraction": null,
+        "prediction_effective_information": 10.309456026640532,
+        "prediction_information_fraction": 0.04253683736973495,
+        "relative_matrix_disagreement": 0.0013928025396403732,
+        "minimum_induced_eigenvalue": -0.004073650850295893,
+        "data_processing_violation": false
+      }
+    },
+    "minimax": {
+      "trace": {
+        "initial_loss": 0.6732313632965088,
+        "final_loss": 0.01692819781601429,
+        "mean_last_100": 0.01311015379615128,
+        "worst_cell_last": [
+          0.35,
+          2.302585092994046,
+          -0.25
+        ]
+      },
+      "risk_grid_3": {
+        "mean": 0.004010791558323911,
+        "worst": 0.00832195021212101,
+        "worst_point": {
+          "alpha": 0.65,
+          "log_amplitude": 0.0,
+          "correction": 0.25
+        }
+      },
+      "risk_grid_5": {
+        "mean": 0.00976955807209015,
+        "worst": 0.044110674411058426,
+        "worst_point": {
+          "alpha": 0.35,
+          "log_amplitude": -1.1512925,
+          "correction": -0.25
+        }
+      },
+      "certificate": {
+        "point": {
+          "alpha": 0.5,
+          "log_amplitude": 0.0,
+          "correction": 0.1
+        },
+        "omega": 1.0,
+        "full_effective_information": 242.3653629213095,
+        "induced_effective_information": null,
+        "information_fraction": null,
+        "prediction_effective_information": 6.3103981754412075,
+        "prediction_information_fraction": 0.026036716217944268,
+        "relative_matrix_disagreement": 0.002079110400856189,
+        "minimum_induced_eigenvalue": -0.013077801056548476,
+        "data_processing_violation": false
+      }
+    }
+  },
+  "seconds": 58.221325397491455
+}
