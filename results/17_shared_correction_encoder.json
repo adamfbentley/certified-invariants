@@ -1,0 +1,66 @@
+{
+  "experiment": "17_shared_correction_encoder_aggregate",
+  "cells": [
+    {
+      "correction": -0.25,
+      "held_out": false,
+      "mean_q_lower_bound": 0.9953721687834406,
+      "sem_q_lower_bound": 0.0008655195425146615,
+      "minimum_q_lower_bound": 0.9925643887220393
+    },
+    {
+      "correction": -0.125,
+      "held_out": true,
+      "mean_q_lower_bound": 0.9977603907458772,
+      "sem_q_lower_bound": 0.0006629584904421505,
+      "minimum_q_lower_bound": 0.9955882861386572
+    },
+    {
+      "correction": 0.0,
+      "held_out": false,
+      "mean_q_lower_bound": 0.9987668230124049,
+      "sem_q_lower_bound": 0.000468708989977846,
+      "minimum_q_lower_bound": 0.9971937654103981
+    },
+    {
+      "correction": 0.125,
+      "held_out": true,
+      "mean_q_lower_bound": 0.9983065096143413,
+      "sem_q_lower_bound": 0.00029600618513106193,
+      "minimum_q_lower_bound": 0.9972999117598081
+    },
+    {
+      "correction": 0.25,
+      "held_out": false,
+      "mean_q_lower_bound": 0.9962993806346152,
+      "sem_q_lower_bound": 0.00020911135425121145,
+      "minimum_q_lower_bound": 0.9957490859647765
+    }
+  ],
+  "minimum_q_lower_bound_across_25": 0.9925643887220393,
+  "worst_q_seed_cv": 0.0017552593237102193,
+  "gates": {
+    "G-17-1": {
+      "pass": true,
+      "criterion": "five finite training runs"
+    },
+    "G-17-2": {
+      "pass": true,
+      "criterion": "all 25 analytic q lower bounds are at least 0.80"
+    },
+    "G-17-3": {
+      "pass": true,
+      "criterion": "all full-minus-induced Fisher residuals are PSD"
+    },
+    "G-17-4": {
+      "pass": true,
+      "criterion": "all held-out half-step q lower bounds are at least 0.80"
+    },
+    "G-17-5": {
+      "pass": true,
+      "criterion": "seed CV of worst-cell q is below 5%"
+    }
+  },
+  "pass": true,
+  "disposition": "shared_encoder_certified_across_correction_interval"
+}

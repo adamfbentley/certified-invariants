@@ -1,0 +1,42 @@
+{
+  "experiment": "19_robust_bottleneck_dimension_aggregate",
+  "dimension_summaries": [
+    {
+      "dimension": 6,
+      "finite": true,
+      "residuals_psd": true,
+      "all_q_at_least_80pct": false,
+      "held_out_q_at_least_80pct": false,
+      "minimum_q_lower_across_125": 0.7601665112698995,
+      "worst_q_seed_cv": 0.05323647143560793,
+      "pass": false
+    },
+    {
+      "dimension": 9,
+      "finite": true,
+      "residuals_psd": true,
+      "all_q_at_least_80pct": true,
+      "held_out_q_at_least_80pct": true,
+      "minimum_q_lower_across_125": 0.8549468578882612,
+      "worst_q_seed_cv": 0.03286809982606408,
+      "pass": true
+    }
+  ],
+  "selected_minimum_dimension": 9,
+  "gates": {
+    "G-19-1": {
+      "pass": true,
+      "criterion": "all ten declared runs are finite"
+    },
+    "G-19-2": {
+      "pass": true,
+      "criterion": "all analytic Fisher residuals are PSD"
+    },
+    "G-19-3": {
+      "pass": true,
+      "criterion": "at least one declared dimension certifies every grid cell"
+    }
+  },
+  "pass": true,
+  "disposition": "smallest_pregistered_passing_dimension_9"
+}

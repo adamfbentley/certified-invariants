@@ -1,0 +1,65 @@
+{
+  "experiment": "16_cross_omega_spectral_encoder",
+  "omega": 0.5,
+  "records": [
+    {
+      "seed": 0,
+      "mean_last_100_loss": 0.00015044822330310126,
+      "analytic_information_fraction_lower_bound": 0.9999816318553847,
+      "linear_effective_information": 89.90372757858222,
+      "full_effective_information": 89.9053789735849,
+      "minimum_residual_eigenvalue": 3.5927139281481533e-06,
+      "composite_relative_frobenius_error": 0.003379254340942822,
+      "maximum_principal_angle_degrees": 0.2932148095372231
+    },
+    {
+      "seed": 1,
+      "mean_last_100_loss": 0.00017491959864855743,
+      "analytic_information_fraction_lower_bound": 0.9999178890900635,
+      "linear_effective_information": 89.8979967611092,
+      "full_effective_information": 89.9053789735849,
+      "minimum_residual_eigenvalue": 3.4567755241444045e-06,
+      "composite_relative_frobenius_error": 0.0055099316558354025,
+      "maximum_principal_angle_degrees": 0.5262735126175283
+    },
+    {
+      "seed": 2,
+      "mean_last_100_loss": 0.0005966661763523006,
+      "analytic_information_fraction_lower_bound": 0.9998399006681699,
+      "linear_effective_information": 89.89098518248329,
+      "full_effective_information": 89.9053789735849,
+      "minimum_residual_eigenvalue": 7.916543467243252e-06,
+      "composite_relative_frobenius_error": 0.008449015799168326,
+      "maximum_principal_angle_degrees": 0.8127729545998754
+    },
+    {
+      "seed": 3,
+      "mean_last_100_loss": 1.1132915442431113e-05,
+      "analytic_information_fraction_lower_bound": 0.9999984322896832,
+      "linear_effective_information": 89.90523802799476,
+      "full_effective_information": 89.9053789735849,
+      "minimum_residual_eigenvalue": 6.951345101126431e-07,
+      "composite_relative_frobenius_error": 0.0013604532456212913,
+      "maximum_principal_angle_degrees": 0.11902657592973588
+    },
+    {
+      "seed": 4,
+      "mean_last_100_loss": 0.0009674308676767396,
+      "analytic_information_fraction_lower_bound": 0.999942149639962,
+      "linear_effective_information": 89.90017791504192,
+      "full_effective_information": 89.9053789735849,
+      "minimum_residual_eigenvalue": 9.953991347385889e-07,
+      "composite_relative_frobenius_error": 0.009992657736584693,
+      "maximum_principal_angle_degrees": 0.8914851154997947
+    }
+  ],
+  "mean_analytic_q_lower_bound": 0.9999360007086526,
+  "minimum_analytic_q_lower_bound": 0.9998399006681699,
+  "checks": {
+    "all_q_lower_at_least_80pct": true,
+    "all_residuals_psd": true,
+    "all_composite_errors_below_5pct": true,
+    "all_maximum_angles_below_5deg": true
+  },
+  "pass": true
+}

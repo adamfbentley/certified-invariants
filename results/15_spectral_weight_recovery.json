@@ -1,0 +1,117 @@
+{
+  "experiment": "15_spectral_weight_recovery",
+  "records": [
+    {
+      "seed": 0,
+      "mean_last_100_loss": 0.00014476573827778338,
+      "composite_relative_frobenius_error": 0.003282952562310498,
+      "principal_angles_degrees": [
+        0.28823568144723555,
+        0.10232753857024192,
+        0.06399013689135474
+      ],
+      "maximum_principal_angle_degrees": 0.28823568144723555,
+      "target_column_cosines": [
+        0.9999911917659506,
+        0.9999962488125209,
+        0.9999967116743734
+      ],
+      "minimum_target_column_cosine": 0.9999911917659506,
+      "composite_bias_norm": 0.007948360789054977
+    },
+    {
+      "seed": 1,
+      "mean_last_100_loss": 0.00010642307757734671,
+      "composite_relative_frobenius_error": 0.003757566067698974,
+      "principal_angles_degrees": [
+        0.3504008057512886,
+        0.09207249333134868,
+        0.02806425207759138
+      ],
+      "maximum_principal_angle_degrees": 0.3504008057512886,
+      "target_column_cosines": [
+        0.9999946660475317,
+        0.9999960026166655,
+        0.9999886136968659
+      ],
+      "minimum_target_column_cosine": 0.9999886136968659,
+      "composite_bias_norm": 0.004313263152146159
+    },
+    {
+      "seed": 2,
+      "mean_last_100_loss": 0.00043349502582714196,
+      "composite_relative_frobenius_error": 0.007104374226142579,
+      "principal_angles_degrees": [
+        0.681748514539027,
+        0.1310065380685672,
+        0.09672562301718433
+      ],
+      "maximum_principal_angle_degrees": 0.681748514539027,
+      "target_column_cosines": [
+        0.9999719203835004,
+        0.9999978537407633,
+        0.9999546824995209
+      ],
+      "minimum_target_column_cosine": 0.9999546824995209,
+      "composite_bias_norm": 0.006047529778867868
+    },
+    {
+      "seed": 3,
+      "mean_last_100_loss": 1.9012584930351293e-05,
+      "composite_relative_frobenius_error": 0.0019593243373796244,
+      "principal_angles_degrees": [
+        0.1909546675901089,
+        0.017886519873845184,
+        0.010804506742596642
+      ],
+      "maximum_principal_angle_degrees": 0.1909546675901089,
+      "target_column_cosines": [
+        0.9999983073396259,
+        0.999996715631128,
+        0.9999992648133567
+      ],
+      "minimum_target_column_cosine": 0.999996715631128,
+      "composite_bias_norm": 0.0001507773421471073
+    },
+    {
+      "seed": 4,
+      "mean_last_100_loss": 0.0013196192414034159,
+      "composite_relative_frobenius_error": 0.01150323804721016,
+      "principal_angles_degrees": [
+        1.0480232104513125,
+        0.4433412810962429,
+        0.05071834890407948
+      ],
+      "maximum_principal_angle_degrees": 1.0480232104513125,
+      "target_column_cosines": [
+        0.9999661665672281,
+        0.9998809631295056,
+        0.9999549501696726
+      ],
+      "minimum_target_column_cosine": 0.9998809631295056,
+      "composite_bias_norm": 0.0011723886978502976
+    }
+  ],
+  "mean_composite_relative_error": 0.005521491048148366,
+  "maximum_angle_across_seeds_degrees": 1.0480232104513125,
+  "gates": {
+    "G-15-1": {
+      "pass": true,
+      "criterion": "every composite operator has <5% relative error"
+    },
+    "G-15-2": {
+      "pass": true,
+      "criterion": "every encoder subspace is within 5 degrees of answer key"
+    },
+    "G-15-3": {
+      "pass": true,
+      "criterion": "every target-column cosine exceeds 0.995"
+    },
+    "G-15-4": {
+      "pass": true,
+      "criterion": "every composite bias norm is below 0.05"
+    }
+  },
+  "pass": true,
+  "interpretation": "exact_score_operator_rediscovered_up_to_bottleneck_coordinates"
+}

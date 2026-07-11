@@ -1,0 +1,61 @@
+{
+  "experiment": "17_shared_correction_encoder",
+  "seed": 3,
+  "training_b": [
+    -0.25,
+    0.0,
+    0.25
+  ],
+  "evaluation_b": [
+    -0.25,
+    -0.125,
+    0.0,
+    0.125,
+    0.25
+  ],
+  "mean_last_100_loss": 0.1893580113351345,
+  "evaluations": [
+    {
+      "correction": -0.25,
+      "held_out": false,
+      "analytic_information_fraction_lower_bound": 0.9941336858751474,
+      "linear_effective_information": 240.9435715694301,
+      "full_effective_information": 242.3653629213104,
+      "minimum_residual_eigenvalue": 0.023608910477182877
+    },
+    {
+      "correction": -0.125,
+      "held_out": true,
+      "analytic_information_fraction_lower_bound": 0.9968322074249499,
+      "linear_effective_information": 241.5975997241992,
+      "full_effective_information": 242.36536292131063,
+      "minimum_residual_eigenvalue": 0.00871471801417079
+    },
+    {
+      "correction": 0.0,
+      "held_out": false,
+      "analytic_information_fraction_lower_bound": 0.9981997680152782,
+      "linear_effective_information": 241.9290490429912,
+      "full_effective_information": 242.36536292131086,
+      "minimum_residual_eigenvalue": 0.0016746507079867504
+    },
+    {
+      "correction": 0.125,
+      "held_out": true,
+      "analytic_information_fraction_lower_bound": 0.9981516137785743,
+      "linear_effective_information": 241.91737812393717,
+      "full_effective_information": 242.36536292131177,
+      "minimum_residual_eigenvalue": 0.005098017982505911
+    },
+    {
+      "correction": 0.25,
+      "held_out": false,
+      "analytic_information_fraction_lower_bound": 0.9966073301242868,
+      "linear_effective_information": 241.54309725561143,
+      "full_effective_information": 242.36536292131086,
+      "minimum_residual_eigenvalue": 0.01690413058943988
+    }
+  ],
+  "worst_q_lower_bound": 0.9941336858751474,
+  "worst_held_out_q_lower_bound": 0.9968322074249499
+}

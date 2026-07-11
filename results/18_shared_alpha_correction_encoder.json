@@ -1,0 +1,240 @@
+{
+  "experiment": "18_shared_alpha_correction_encoder_aggregate",
+  "grid": [
+    {
+      "alpha": 0.35,
+      "correction": -0.25,
+      "training_anchor": true,
+      "mean_q_lower_bound": 0.6427233307041129,
+      "sem_q_lower_bound": 0.04918360174813338,
+      "minimum_q_lower_bound": 0.5214079076379278
+    },
+    {
+      "alpha": 0.35,
+      "correction": -0.125,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.6180224395416984,
+      "sem_q_lower_bound": 0.05224786467342046,
+      "minimum_q_lower_bound": 0.4861246987524081
+    },
+    {
+      "alpha": 0.35,
+      "correction": 0.0,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.5922791749318661,
+      "sem_q_lower_bound": 0.055149020691929077,
+      "minimum_q_lower_bound": 0.45056448626172363
+    },
+    {
+      "alpha": 0.35,
+      "correction": 0.125,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.5656495323473761,
+      "sem_q_lower_bound": 0.05782051351509992,
+      "minimum_q_lower_bound": 0.41510091359883067
+    },
+    {
+      "alpha": 0.35,
+      "correction": 0.25,
+      "training_anchor": true,
+      "mean_q_lower_bound": 0.5383077565894749,
+      "sem_q_lower_bound": 0.0601965761248396,
+      "minimum_q_lower_bound": 0.38010911751785753
+    },
+    {
+      "alpha": 0.425,
+      "correction": -0.25,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.7964646873863546,
+      "sem_q_lower_bound": 0.03170663561067096,
+      "minimum_q_lower_bound": 0.7293561245951683
+    },
+    {
+      "alpha": 0.425,
+      "correction": -0.125,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.776902733107755,
+      "sem_q_lower_bound": 0.03501015793012631,
+      "minimum_q_lower_bound": 0.6979715526683185
+    },
+    {
+      "alpha": 0.425,
+      "correction": 0.0,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.7555268028686267,
+      "sem_q_lower_bound": 0.038456364368539685,
+      "minimum_q_lower_bound": 0.6643755675295677
+    },
+    {
+      "alpha": 0.425,
+      "correction": 0.125,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.7323927322418229,
+      "sem_q_lower_bound": 0.04199721377217231,
+      "minimum_q_lower_bound": 0.6288163154295776
+    },
+    {
+      "alpha": 0.425,
+      "correction": 0.25,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.7075855943212446,
+      "sem_q_lower_bound": 0.045575306568092055,
+      "minimum_q_lower_bound": 0.5916065407649205
+    },
+    {
+      "alpha": 0.5,
+      "correction": -0.25,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.9128595297271291,
+      "sem_q_lower_bound": 0.015029679695936991,
+      "minimum_q_lower_bound": 0.8793220858890861
+    },
+    {
+      "alpha": 0.5,
+      "correction": -0.125,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.9026850818955421,
+      "sem_q_lower_bound": 0.01728295023093263,
+      "minimum_q_lower_bound": 0.8688476640163268
+    },
+    {
+      "alpha": 0.5,
+      "correction": 0.0,
+      "training_anchor": true,
+      "mean_q_lower_bound": 0.8904868109940427,
+      "sem_q_lower_bound": 0.01983684183638272,
+      "minimum_q_lower_bound": 0.8551259792430371
+    },
+    {
+      "alpha": 0.5,
+      "correction": 0.125,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.8761977080122625,
+      "sem_q_lower_bound": 0.022679854912686974,
+      "minimum_q_lower_bound": 0.8309784332877349
+    },
+    {
+      "alpha": 0.5,
+      "correction": 0.25,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.8597655206064664,
+      "sem_q_lower_bound": 0.02579605405871698,
+      "minimum_q_lower_bound": 0.8037573687500316
+    },
+    {
+      "alpha": 0.575,
+      "correction": -0.25,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.9636201638477171,
+      "sem_q_lower_bound": 0.006765055579275343,
+      "minimum_q_lower_bound": 0.9397939301623063
+    },
+    {
+      "alpha": 0.575,
+      "correction": -0.125,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.963932494219115,
+      "sem_q_lower_bound": 0.006857878149852562,
+      "minimum_q_lower_bound": 0.9394422999038219
+    },
+    {
+      "alpha": 0.575,
+      "correction": 0.0,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.9625643527958427,
+      "sem_q_lower_bound": 0.007305855221027885,
+      "minimum_q_lower_bound": 0.9377100893336016
+    },
+    {
+      "alpha": 0.575,
+      "correction": 0.125,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.9594010966974882,
+      "sem_q_lower_bound": 0.008187496919748015,
+      "minimum_q_lower_bound": 0.9344602593883093
+    },
+    {
+      "alpha": 0.575,
+      "correction": 0.25,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.9543253922928827,
+      "sem_q_lower_bound": 0.009525423964681189,
+      "minimum_q_lower_bound": 0.9295425041539299
+    },
+    {
+      "alpha": 0.65,
+      "correction": -0.25,
+      "training_anchor": true,
+      "mean_q_lower_bound": 0.9397715951478857,
+      "sem_q_lower_bound": 0.009782163217587759,
+      "minimum_q_lower_bound": 0.9156409012519444
+    },
+    {
+      "alpha": 0.65,
+      "correction": -0.125,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.9488197269518087,
+      "sem_q_lower_bound": 0.009441919842958587,
+      "minimum_q_lower_bound": 0.925194946890014
+    },
+    {
+      "alpha": 0.65,
+      "correction": 0.0,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.956744330030691,
+      "sem_q_lower_bound": 0.009023862818260493,
+      "minimum_q_lower_bound": 0.9342319094665604
+    },
+    {
+      "alpha": 0.65,
+      "correction": 0.125,
+      "training_anchor": false,
+      "mean_q_lower_bound": 0.9634447471010198,
+      "sem_q_lower_bound": 0.008521026022443746,
+      "minimum_q_lower_bound": 0.9426854986026718
+    },
+    {
+      "alpha": 0.65,
+      "correction": 0.25,
+      "training_anchor": true,
+      "mean_q_lower_bound": 0.9688123466224244,
+      "sem_q_lower_bound": 0.007940699070672597,
+      "minimum_q_lower_bound": 0.9501186352032778
+    }
+  ],
+  "minimum_q_lower_bound_across_125": 0.38010911751785753,
+  "worst_grid_cell": {
+    "alpha": 0.35,
+    "correction": 0.25,
+    "training_anchor": true,
+    "mean_q_lower_bound": 0.5383077565894749,
+    "sem_q_lower_bound": 0.0601965761248396,
+    "minimum_q_lower_bound": 0.38010911751785753
+  },
+  "worst_q_seed_cv": 0.2500495944563062,
+  "amplitude_invariance": "exact: a0 changes all feature variances by one common factor and does not rotate the score/encoder subspaces",
+  "gates": {
+    "G-18-1": {
+      "pass": true,
+      "criterion": "five finite training runs"
+    },
+    "G-18-2": {
+      "pass": false,
+      "criterion": "all 125 analytic q lower bounds are at least 0.80"
+    },
+    "G-18-3": {
+      "pass": true,
+      "criterion": "all full-minus-induced Fisher residuals are PSD"
+    },
+    "G-18-4": {
+      "pass": false,
+      "criterion": "all 100 held-out q lower bounds are at least 0.80"
+    },
+    "G-18-5": {
+      "pass": false,
+      "criterion": "seed CV of worst-cell q is below 5%"
+    }
+  },
+  "pass": false,
+  "disposition": "three_dimensional_robust_compression_limit_detected"
+}

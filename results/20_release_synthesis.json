@@ -1,0 +1,57 @@
+{
+  "experiment": "20_release_synthesis",
+  "scientific_alpha_ready": true,
+  "external_publication_ready": false,
+  "gates": {
+    "G-20-1": {
+      "pass": true,
+      "criterion": "isolated wheel build/install/smoke gate passes"
+    },
+    "G-20-2": {
+      "pass": true,
+      "criterion": "frozen manifest contains 25 tasks"
+    },
+    "G-20-3": {
+      "pass": true,
+      "criterion": "exact-score ceiling positive control passes"
+    },
+    "G-20-4": {
+      "pass": true,
+      "criterion": "local spectral answer-key recovery passes across omega tasks"
+    },
+    "G-20-5": {
+      "pass": true,
+      "criterion": "correction-shared encoder gate passes"
+    },
+    "G-20-6": {
+      "pass": true,
+      "criterion": "3D rectangle failure and declared dimension successor are both recorded"
+    },
+    "G-20-7": {
+      "pass": true,
+      "criterion": "robust-compression failure remains in durable ledger"
+    },
+    "G-20-8": {
+      "pass": true,
+      "criterion": "material-neighbour memo and logged release audit exist"
+    },
+    "G-20-9": {
+      "pass": true,
+      "criterion": "population robust-subspace objective diagnoses the simulation-training gap"
+    }
+  },
+  "blockers": {
+    "external_publication": [
+      "No project license has been selected or declared.",
+      "The working tree contains mixed pre-existing and project changes; a clean version-control boundary has not been authorized."
+    ],
+    "scientific_v0.1": []
+  },
+  "cross_omega_shared_encoder": "deferred_estimand_expansion",
+  "next_scientific_options": [
+    "translate population smooth-max subspace objective into simulation training",
+    "certify near-global maximin quality of the numerical 3D candidate",
+    "enter non-Gaussian extension only after robust linear answer key"
+  ],
+  "pass": true
+}

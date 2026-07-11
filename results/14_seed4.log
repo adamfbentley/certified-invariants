@@ -1,0 +1,39 @@
+seed=4 replicate=0: q=0.9957127811181589
+seed=4 replicate=1: q=0.9999063421639843
+seed=4 replicate=2: q=1.0089159859562526
+seed=4 replicate=3: q=0.9938136892202075
+seed=4 replicate=4: q=1.0056299311405308
+seed=4 replicate=5: q=1.0021688983688675
+seed=4 replicate=6: q=1.0110800178859265
+seed=4 replicate=7: q=1.0158031915567516
+{
+  "experiment": "14_near_ceiling_resolution",
+  "seed": 4,
+  "trigger_tier1_q": 1.001396587322031,
+  "training_mean_last_100_loss": 0.0013196192414034159,
+  "replicates": 8,
+  "samples_per_replicate": 30000,
+  "information_fraction": 1.0041827111564487,
+  "induced_effective_information": 243.3791072287372,
+  "full_effective_information": 242.3653629213095,
+  "bootstrap_valid_fraction": 1.0,
+  "bootstrap_lower_95": 242.19001776011734,
+  "bootstrap_upper_95": 244.5878540871267,
+  "point_data_processing_violation": true,
+  "bootstrap_ceiling_compatible": true,
+  "mean_eigenvalues": [
+    5.006609375575446,
+    448.12097649546973,
+    1433.2652068993914
+  ],
+  "relative_matrix_disagreement": 4.4881860491961873e-07,
+  "gates": {
+    "mean_positive_definite": true,
+    "bootstrap_valid_at_least_99pct": true,
+    "point_q_within_5pct_of_one": true,
+    "bootstrap_ceiling_compatible": true,
+    "matrix_disagreement_below_1pct": true
+  },
+  "pass": true,
+  "disposition": "FINITE_SAMPLE_OVERSHOOT_RESOLVED"
+}

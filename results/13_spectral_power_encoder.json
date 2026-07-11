@@ -1,0 +1,31 @@
+{
+  "experiment": "13_spectral_power_encoder",
+  "information_fraction_mean": 0.9913250719376085,
+  "information_fraction_sem": 0.006003355225839304,
+  "information_fraction_minimum": 0.9697392461317507,
+  "generic_raw_cnn_reference": 0.05005402939996684,
+  "gates": {
+    "G-13-1": {
+      "pass": true,
+      "criterion": "five finite runs"
+    },
+    "G-13-2": {
+      "pass": false,
+      "criterion": "all Tier-1 certificates PSD and nonleaking"
+    },
+    "G-13-3": {
+      "pass": true,
+      "criterion": "all matrix disagreements below 10%"
+    },
+    "G-13-4": {
+      "pass": true,
+      "criterion": "every seed retains at least 80% of effective information"
+    },
+    "G-13-5": {
+      "pass": true,
+      "criterion": "mean q exceeds generic raw CNN reference"
+    }
+  },
+  "pass": false,
+  "architecture_status": "within_20pct_of_ceiling"
+}

@@ -1,0 +1,49 @@
+{
+  "experiment": "22_population_maximin_subspace_aggregate",
+  "dimension_summaries": [
+    {
+      "dimension": 3,
+      "median_initial_worst_q": 0.7589421096721954,
+      "median_final_worst_q": 0.9986400306565034,
+      "minimum_final_worst_q": 0.9980218421335282,
+      "maximum_final_worst_q": 0.9989084509829848,
+      "final_worst_q_cv": 0.0003442509179497608,
+      "median_improved": true
+    },
+    {
+      "dimension": 6,
+      "median_initial_worst_q": 0.8176755817945667,
+      "median_final_worst_q": 0.9999977817655773,
+      "minimum_final_worst_q": 0.9999977491459349,
+      "maximum_final_worst_q": 0.9999977943597879,
+      "final_worst_q_cv": 1.7326965923041454e-08,
+      "median_improved": true
+    }
+  ],
+  "gates": {
+    "G-22-1": {
+      "pass": true,
+      "criterion": "all ten numerical optimizations are finite"
+    },
+    "G-22-2": {
+      "pass": true,
+      "criterion": "all exact Fisher residual checks are PSD"
+    },
+    "G-22-3": {
+      "pass": true,
+      "criterion": "every 6D numerical candidate clears q>=0.80"
+    },
+    "G-22-4": {
+      "pass": true,
+      "criterion": "6D final worst-q CV is below 2%"
+    },
+    "G-22-5": {
+      "pass": true,
+      "criterion": "median worst q improves over initialization at both dimensions"
+    }
+  },
+  "pass": true,
+  "three_dimensional_candidate_clears_80pct": true,
+  "interpretation": "simulation_training_gap_confirmed_6d_population_objective_succeeds",
+  "maximin_status": "numerical_candidate_not_global_proof"
+}
