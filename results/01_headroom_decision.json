@@ -1,0 +1,93 @@
+{
+  "experiment": "01_headroom_decision_synthesis",
+  "prerequisites": {
+    "legacy_class_rejected": true,
+    "replacement_raw_geometry_pass": true,
+    "local_hard_cell_replication_pass": true,
+    "surrogate_internal_gates_pass": true,
+    "high_sample_pivot_audit_pass": true
+  },
+  "surrogate_median_headroom": 1.9667194928684626,
+  "predeclared_threshold": 2.0,
+  "high_sample_audit": {
+    "selected_cells": [
+      [
+        0.1,
+        24
+      ],
+      [
+        0.25,
+        6
+      ],
+      [
+        0.25,
+        24
+      ],
+      [
+        0.5,
+        1
+      ],
+      [
+        0.5,
+        6
+      ],
+      [
+        0.5,
+        24
+      ],
+      [
+        1.0,
+        1
+      ],
+      [
+        1.0,
+        6
+      ]
+    ],
+    "all_lower_3sem_above_kl_half": true,
+    "all_neighbour_stable": true
+  },
+  "failed_intermediate_ledgers": {
+    "01c_initial_hard_cell_bootstrap": "FAIL then 01d PASS at doubled replicates",
+    "01f_uncorrected_knn": {
+      "G-01f-1": {
+        "pass": true,
+        "criterion": "estimated summary KL <= exact raw KL + 3 SEM"
+      },
+      "G-01f-2": {
+        "pass": false,
+        "criterion": "k=5 vs k=10 joint KL difference < 0.10"
+      },
+      "G-01f-3": {
+        "pass": false,
+        "criterion": "|estimated joint KL - 0.5| < 0.15"
+      }
+    },
+    "01g_null_corrected_knn": {
+      "G-01g-1": {
+        "pass": true,
+        "criterion": "corrected summary KL <= exact raw KL + 3 SEM"
+      },
+      "G-01g-2": {
+        "pass": false,
+        "criterion": "corrected k=5 vs k=10 joint difference < 0.10"
+      },
+      "G-01g-3": {
+        "pass": false,
+        "criterion": "|corrected joint KL-0.5| < 0.15"
+      }
+    }
+  },
+  "decision": "PIVOT_TO_CERTIFIED_BENCHMARK_TRACK",
+  "decision_basis": "The internally coherent surrogate median is 1.967x (<2x), and high-sample exact-summary simulation shows all eight median-determining surrogate separations already have joint KL significantly above 1/2, so their true crossings are smaller.",
+  "evidence_grade": {
+    "raw_field": "exact analytic KL with optimizer invariants",
+    "local_summary": "cross-fitted conditional-score estimate with bootstrap",
+    "global_summary": "high-sample simulation/kNN, not analytic density"
+  },
+  "scope_effect": {
+    "core": "public certified benchmark, exact ceilings/raw floors, leakage-audited representation grading, Bayes-vs-minimax evaluation",
+    "deferred": "Binder/Ising rediscovery, symbolic distillation, Platonic convergence, foundation encoders"
+  },
+  "pass": true
+}

@@ -1,0 +1,15 @@
+B=0 m=1: summary=0.169556 raw=0.028198 headroom=6.013
+B=0 m=6: summary=0.069507 raw=0.011353 headroom=6.123
+B=0 m=24: summary=0.034790 raw=0.005640 headroom=6.169
+B=0.1 m=1: summary=0.180542 raw=0.054272 headroom=3.327
+B=0.1 m=6: summary=0.080640 raw=0.034204 headroom=2.358
+B=0.1 m=24: summary=0.046069 raw=0.025122 headroom=1.834
+B=0.25 m=1: summary=0.197241 raw=0.085474 headroom=2.308
+B=0.25 m=6: summary=0.097485 raw=0.057202 headroom=1.704
+B=0.25 m=24: summary=0.062915 raw=0.033325 headroom=1.888
+B=0.5 m=1: summary=0.225073 raw=0.125757 headroom=1.790
+B=0.5 m=6: summary=0.125610 raw=0.066870 headroom=1.878
+B=0.5 m=24: summary=0.090894 raw=0.046216 headroom=1.967
+B=1 m=1: summary=0.281323 raw=0.166040 headroom=1.694
+B=1 m=6: summary=0.182007 raw=0.092651 headroom=1.964
+B=1 m=24: summary=0.148169 raw=0.073901 headroom=2.005

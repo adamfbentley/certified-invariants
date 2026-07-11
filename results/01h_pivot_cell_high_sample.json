@@ -1,0 +1,236 @@
+{
+  "experiment": "01h_pivot_cell_high_sample",
+  "configuration": {
+    "selected_cells": [
+      [
+        0.1,
+        24
+      ],
+      [
+        0.25,
+        6
+      ],
+      [
+        0.25,
+        24
+      ],
+      [
+        0.5,
+        1
+      ],
+      [
+        0.5,
+        6
+      ],
+      [
+        0.5,
+        24
+      ],
+      [
+        1.0,
+        1
+      ],
+      [
+        1.0,
+        6
+      ]
+    ],
+    "n_samples_per_distribution": 60000,
+    "n_independent_replicates": 3,
+    "neighbors": [
+      10,
+      20
+    ]
+  },
+  "cells": {
+    "B=0.1,m=24": {
+      "bound": 0.1,
+      "sample_replicates": 24,
+      "surrogate_headroom": 1.8338192419825072,
+      "surrogate_joint_kl": 0.5005299930435383,
+      "k10_single_values": [
+        0.04605911901880944,
+        0.04366207356772993,
+        0.03933461019410504
+      ],
+      "k20_single_values": [
+        0.049450540700069504,
+        0.04392691993493234,
+        0.04467575539747201
+      ],
+      "k10_joint_mean": 1.0324464222451553,
+      "k20_joint_mean": 1.104425728259791,
+      "k20_joint_sem": 0.041519042606654594,
+      "lower_3sem": 0.9798686004398272,
+      "threshold_rejection_pass": true,
+      "neighbour_stability_pass": true
+    },
+    "B=0.25,m=6": {
+      "bound": 0.25,
+      "sample_replicates": 6,
+      "surrogate_headroom": 1.7042253521126758,
+      "surrogate_joint_kl": 0.49950113065432644,
+      "k10_single_values": [
+        0.1317573400719768,
+        0.1321071890772637,
+        0.1299588983017822
+      ],
+      "k20_single_values": [
+        0.1369964865039122,
+        0.13824588635695273,
+        0.1364619372607296
+      ],
+      "k10_joint_mean": 0.7876468549020454,
+      "k20_joint_mean": 0.8234086202431892,
+      "k20_joint_sem": 0.0031715035122414975,
+      "lower_3sem": 0.8138941097064647,
+      "threshold_rejection_pass": true,
+      "neighbour_stability_pass": true
+    },
+    "B=0.25,m=24": {
+      "bound": 0.25,
+      "sample_replicates": 24,
+      "surrogate_headroom": 1.8879120879120874,
+      "surrogate_joint_kl": 0.5009288577323225,
+      "k10_single_values": [
+        0.04228695843677787,
+        0.03854478969126736,
+        0.04854056905031968
+      ],
+      "k20_single_values": [
+        0.045593050302910165,
+        0.04185196388217625,
+        0.04969797676479133
+      ],
+      "k10_joint_mean": 1.0349785374269191,
+      "k20_joint_mean": 1.097143927599022,
+      "k20_joint_sem": 0.0543782506578544,
+      "lower_3sem": 0.9340091756254588,
+      "threshold_rejection_pass": true,
+      "neighbour_stability_pass": true
+    },
+    "B=0.5,m=1": {
+      "bound": 0.5,
+      "sample_replicates": 1,
+      "surrogate_headroom": 1.7897495631916134,
+      "surrogate_joint_kl": 0.500204983760269,
+      "k10_single_values": [
+        0.6004597176912804,
+        0.5926491711108277,
+        0.5974906064136559
+      ],
+      "k20_single_values": [
+        0.6102643718774465,
+        0.6021739718272578,
+        0.6064411058309718
+      ],
+      "k10_joint_mean": 0.5968664984052546,
+      "k20_joint_mean": 0.6062931498452254,
+      "k20_joint_sem": 0.002336668673796944,
+      "lower_3sem": 0.5992831438238346,
+      "threshold_rejection_pass": true,
+      "neighbour_stability_pass": true
+    },
+    "B=0.5,m=6": {
+      "bound": 0.5,
+      "sample_replicates": 6,
+      "surrogate_headroom": 1.8784227820372401,
+      "surrogate_joint_kl": 0.500176187871685,
+      "k10_single_values": [
+        0.1199821124888154,
+        0.12443396262639247,
+        0.12851854269522617
+      ],
+      "k20_single_values": [
+        0.1277987889367042,
+        0.13047446787185066,
+        0.13260321995382388
+      ],
+      "k10_joint_mean": 0.745869235620868,
+      "k20_joint_mean": 0.7817529535247574,
+      "k20_joint_sem": 0.008339472475972713,
+      "lower_3sem": 0.7567345360968393,
+      "threshold_rejection_pass": true,
+      "neighbour_stability_pass": true
+    },
+    "B=0.5,m=24": {
+      "bound": 0.5,
+      "sample_replicates": 24,
+      "surrogate_headroom": 1.9667194928684626,
+      "surrogate_joint_kl": 0.5007406866067265,
+      "k10_single_values": [
+        0.04259685492535952,
+        0.03816963007726439,
+        0.04030627386038391
+      ],
+      "k20_single_values": [
+        0.04658286941164225,
+        0.04056070266607461,
+        0.04293501756444094
+      ],
+      "k10_joint_mean": 0.9685820709040625,
+      "k20_joint_mean": 1.0406287171372623,
+      "k20_joint_sem": 0.042032629857159325,
+      "lower_3sem": 0.9145308275657844,
+      "threshold_rejection_pass": true,
+      "neighbour_stability_pass": true
+    },
+    "B=1.0,m=1": {
+      "bound": 1.0,
+      "sample_replicates": 1,
+      "surrogate_headroom": 1.6943096603440666,
+      "surrogate_joint_kl": 0.500422726249908,
+      "k10_single_values": [
+        0.5799943419566076,
+        0.5884992370502765,
+        0.5774445428810302
+      ],
+      "k20_single_values": [
+        0.590849678563988,
+        0.5968207171361584,
+        0.5849356908866908
+      ],
+      "k10_joint_mean": 0.5819793739626381,
+      "k20_joint_mean": 0.5908686955289456,
+      "k20_joint_sem": 0.003430924728181902,
+      "lower_3sem": 0.5805759213444,
+      "threshold_rejection_pass": true,
+      "neighbour_stability_pass": true
+    },
+    "B=1.0,m=6": {
+      "bound": 1.0,
+      "sample_replicates": 6,
+      "surrogate_headroom": 1.9644268774703557,
+      "surrogate_joint_kl": 0.500483315596103,
+      "k10_single_values": [
+        0.10890002732068144,
+        0.1141262050570318,
+        0.11496572260887977
+      ],
+      "k20_single_values": [
+        0.11526162491687729,
+        0.11631080801291639,
+        0.11906285433132953
+      ],
+      "k10_joint_mean": 0.675983909973186,
+      "k20_joint_mean": 0.7012705745222464,
+      "k20_joint_sem": 0.006800571912567711,
+      "lower_3sem": 0.6808688587845433,
+      "threshold_rejection_pass": true,
+      "neighbour_stability_pass": true
+    }
+  },
+  "gates": {
+    "G-01h-1": {
+      "pass": true,
+      "criterion": "all eight lower-3SEM joint KL > 0.5"
+    },
+    "G-01h-2": {
+      "pass": true,
+      "criterion": "all eight k10/k20 joint differences < 0.10"
+    }
+  },
+  "pass": true,
+  "disposition": "PIVOT_TO_CERTIFIED_BENCHMARK_TRACK",
+  "evidence_grade": "simulation-validated, not analytic summary KL"
+}
