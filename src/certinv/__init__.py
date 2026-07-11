@@ -1,10 +1,10 @@
 """certinv — certified representation learning in exactly solvable testbeds.
 
-Port status (see docs/LINEAGE.md): all functionality currently lives in
-legacy/ as verbatim, provenance-frozen copies from universality-discovery.
-Modules here are ported incrementally, each port gated by the corresponding
-test in tests/. DO NOT import from legacy/ in new experiment code except
-through the shims in this package, so the port boundary stays visible.
+The clean spectral likelihood, score geometry, and conditional-score
+information accounting are implemented in :mod:`certinv.testbed` and
+:mod:`certinv.information`. Remaining inherited estimators and floor
+optimizers are ported incrementally under independent gates. ``legacy/`` is
+available only through explicit reproduction shims.
 """
 
-__version__ = "0.0.1"
+__version__ = "0.1.0"
