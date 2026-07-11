@@ -1,0 +1,226 @@
+{
+  "failure_ledger": [
+    {
+      "id": "F-00c",
+      "finding": "Inherited symmetric rational U grid infeasible",
+      "disposition": "Replaced by positive normalized log-spectrum class",
+      "status": "resolved_by_redesign"
+    },
+    {
+      "id": "F-01c",
+      "finding": "omega=2.5 summary Schur bootstrap unstable at 8 replicates",
+      "disposition": "Doubled-replicate 01d passed",
+      "status": "resolved_by_preregistered_replication"
+    },
+    {
+      "id": "F-01f/01g",
+      "finding": "Low-sample kNN summary KL disagreed with lognormal surrogate",
+      "disposition": "High-sample 01h changed method/budget and passed pivot audit",
+      "status": "resolved_by_higher_fidelity_validation"
+    },
+    {
+      "id": "F-02",
+      "finding": "Hard-max minimax training unstable and worse than Bayes",
+      "metrics": {
+        "worst_mse": 0.03798024542629719,
+        "seed_cv": 0.37112314208497627
+      },
+      "disposition": "Method retired",
+      "status": "standing_negative"
+    },
+    {
+      "id": "F-02a",
+      "finding": "Exponentiated-gradient group DRO worse than hard max and constant",
+      "metrics": {
+        "worst_mse": 0.060859255492687225,
+        "seed_cv": 0.3821450036934365
+      },
+      "disposition": "Method retired",
+      "status": "standing_negative"
+    },
+    {
+      "id": "F-02b",
+      "finding": "Smooth-max stable but worse than Bayes and constant",
+      "metrics": {
+        "worst_mse": 0.05953544527292252,
+        "seed_cv": 0.07701988717592763
+      },
+      "disposition": "Activated Bayes-training plus worst-case-evaluation fallback",
+      "status": "standing_negative"
+    },
+    {
+      "id": "F-02c/02d",
+      "finding": "Bayes bottleneck induced-Fisher Schur below bootstrap PSD resolution",
+      "metrics": {
+        "valid_bootstrap_fraction": 0.8749,
+        "information_fraction_point_estimate": 0.006774964461130061
+      },
+      "disposition": "Representation-information claim retired for this model/cell",
+      "status": "standing_negative"
+    },
+    {
+      "id": "F-05",
+      "finding": "Score-directed width bottlenecks still failed all-seed PSD certification",
+      "metrics": {
+        "valid_seed_count": 2,
+        "valid_seed_mean_information_fraction": 0.012209153739624183
+      },
+      "disposition": "Width representation claim remains retired; moved objective to raw fields",
+      "status": "standing_negative"
+    },
+    {
+      "id": "F-07",
+      "finding": "Doubling raw score-training increased valid-seed mean q but lost all-seed PSD reliability",
+      "metrics": {
+        "valid_seed_mean_information_fraction": 0.06556027489280974,
+        "validated_default_steps": 600
+      },
+      "disposition": "Retained 600-step Experiment-06 configuration",
+      "status": "standing_negative"
+    },
+    {
+      "id": "F-08",
+      "finding": "Frozen raw score configuration failed all-seed PSD reliability in three of five omega cells",
+      "metrics": {
+        "passing_omega_cells": [
+          0.5,
+          1.0
+        ],
+        "failing_omega_cells": [
+          0.3,
+          1.5,
+          2.5
+        ],
+        "valid_seed_count_in_each_failed_cell": 4,
+        "principal_angle_q_spearman_rho": 0.39999999999999997,
+        "principal_angle_q_spearman_pvalue": 0.5046315754686912,
+        "tier2_resolution_bootstrap_valid_fractions": {
+          "omega_0.3": 1.0,
+          "omega_1.5": 0.9977,
+          "omega_2.5": 0.9132
+        }
+      },
+      "disposition": "Tier-2 replication certifies the three failed models; uniform Tier-1 and hardness-tracking claims remain prohibited",
+      "status": "resolved_at_tier2_tier1_limitation_stands"
+    },
+    {
+      "id": "F-13",
+      "finding": "Two near-ceiling spectral-power Tier-1 point estimates exceeded q=1",
+      "metrics": {
+        "tier1_q_seed2": 1.0018040855760926,
+        "tier1_q_seed4": 1.001396587322031,
+        "tier2_q_seed2": 0.9999264753303571,
+        "tier2_q_seed4": 1.0041827111564487
+      },
+      "disposition": "Replicated intervals are ceiling-compatible; retain Tier-1 failure and validate architecture only under tiered protocol",
+      "status": "resolved_at_tier2_tier1_limitation_stands"
+    },
+    {
+      "id": "F-18",
+      "finding": "A 3D shared encoder failed the full alpha-by-correction rectangle",
+      "metrics": {
+        "dimension3_worst_q_lower": 0.38010911751785753,
+        "dimension6_worst_q_lower": 0.7601665112698995,
+        "dimension9_worst_q_lower": 0.8549468578882612,
+        "pooled_dimension6_worst_q_lower": 0.9999977553852692,
+        "population_optimized_dimension3_minimum_worst_q": 0.9980218421335282
+      },
+      "disposition": "3D/6D simulation-training failures stand; analytic and population objectives show robust 3D capacity, so the failure is optimizer/objective-specific",
+      "status": "resolved_as_training_objective_failure"
+    },
+    {
+      "id": "F-13",
+      "finding": "Two near-ceiling spectral-power Tier-1 point estimates exceeded q=1",
+      "metrics": {
+        "tier1_q_seed2": 1.0018040855760926,
+        "tier1_q_seed4": 1.001396587322031,
+        "tier2_q_seed2": 0.9999264753303571,
+        "tier2_q_seed4": 1.0041827111564487
+      },
+      "disposition": "Replicated intervals are ceiling-compatible; retain Tier-1 failure and validate architecture only under tiered protocol",
+      "status": "resolved_at_tier2_tier1_limitation_stands"
+    }
+  ],
+  "first_benchmark_synthesis": {
+    "benchmark_task": "fixed-omega-1-B-0.25",
+    "bayes_worst_mse": 0.021884897351264955,
+    "bayes_worst_mse_sem": 0.0007745222564264181,
+    "constant_baseline_worst_mse": 0.0225,
+    "optimizer_decision": "Bayes training plus independent worst-case evaluation",
+    "representation_certificate": "retired for first bottleneck",
+    "raw_score_representation": {
+      "status": "PASS at omega=1; cross-omega generalization FAIL",
+      "information_fraction_mean": 0.05005402939996684,
+      "information_fraction_sem": 0.01469266371776735,
+      "cross_omega_passing_cells": [
+        0.5,
+        1.0
+      ],
+      "cross_omega_failing_cells": [
+        0.3,
+        1.5,
+        2.5
+      ],
+      "tiered_scorecard": {
+        "status": "PASS",
+        "certified_model_seed_cells": 25,
+        "tier1_cells": 22,
+        "tier2_cells": 3,
+        "mean_q_by_omega": {
+          "0.3": 0.032320193490087565,
+          "0.5": 0.04118451438518031,
+          "1.0": 0.05005402939996684,
+          "1.5": 0.020432029440742565,
+          "2.5": 0.06524563824729265
+        }
+      }
+    },
+    "spectral_power_representation": {
+      "tier1_status": "FAIL due two point overshoots",
+      "tiered_status": "PASS",
+      "information_fraction_mean": 0.9913250719376085,
+      "information_fraction_sem": 0.006003355225839304,
+      "minimum_seed_fraction": 0.9697392461317507,
+      "analytic_cross_omega_minimum_q_lower": 0.9998304226844762,
+      "analytic_cross_omega_maximum_angle_degrees": 1.085400156519419,
+      "architecture_gate": "within 20% of ceiling",
+      "scope": "local fiducial encoders with point-specific normalization"
+    },
+    "shared_robust_representation": {
+      "correction_only_dimension3": {
+        "status": "PASS",
+        "minimum_q_lower": 0.9925643887220393
+      },
+      "alpha_correction_dimension3": {
+        "status": "FAIL",
+        "minimum_q_lower": 0.38010911751785753
+      },
+      "declared_dimension_audit": [
+        {
+          "dimension": 6,
+          "finite": true,
+          "residuals_psd": true,
+          "all_q_at_least_80pct": false,
+          "held_out_q_at_least_80pct": false,
+          "minimum_q_lower_across_125": 0.7601665112698995,
+          "worst_q_seed_cv": 0.05323647143560793,
+          "pass": false
+        },
+        {
+          "dimension": 9,
+          "finite": true,
+          "residuals_psd": true,
+          "all_q_at_least_80pct": true,
+          "held_out_q_at_least_80pct": true,
+          "minimum_q_lower_across_125": 0.8549468578882612,
+          "worst_q_seed_cv": 0.03286809982606408,
+          "pass": true
+        }
+      ],
+      "simulation_trainer_smallest_pregistered_passing_dimension": 9,
+      "population_optimized_dimension3_minimum_worst_q": 0.9980218421335282,
+      "capacity_interpretation": "robust 3D subspace exists numerically; simulation objective fails"
+    },
+    "next_scientific_action": "Translate the successful population smooth-max subspace objective back into simulation training for a shared 3D encoder."
+  }
+}

@@ -1,0 +1,743 @@
+{
+  "schema_version": 1,
+  "package_version": "0.1.0",
+  "benchmark": "certified-invariants-log-spectrum-v1",
+  "task_count": 25,
+  "tasks": [
+    {
+      "name": "fixed-omega-0.3-B-0",
+      "omega": 0.3,
+      "correction_bound": 0.0,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-0.3-B-0.1",
+      "omega": 0.3,
+      "correction_bound": 0.1,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-0.3-B-0.25",
+      "omega": 0.3,
+      "correction_bound": 0.25,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-0.3-B-0.5",
+      "omega": 0.3,
+      "correction_bound": 0.5,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-0.3-B-1",
+      "omega": 0.3,
+      "correction_bound": 1.0,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": true,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-0.5-B-0",
+      "omega": 0.5,
+      "correction_bound": 0.0,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-0.5-B-0.1",
+      "omega": 0.5,
+      "correction_bound": 0.1,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-0.5-B-0.25",
+      "omega": 0.5,
+      "correction_bound": 0.25,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-0.5-B-0.5",
+      "omega": 0.5,
+      "correction_bound": 0.5,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-0.5-B-1",
+      "omega": 0.5,
+      "correction_bound": 1.0,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": true,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-1-B-0",
+      "omega": 1.0,
+      "correction_bound": 0.0,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-1-B-0.1",
+      "omega": 1.0,
+      "correction_bound": 0.1,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-1-B-0.25",
+      "omega": 1.0,
+      "correction_bound": 0.25,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-1-B-0.5",
+      "omega": 1.0,
+      "correction_bound": 0.5,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-1-B-1",
+      "omega": 1.0,
+      "correction_bound": 1.0,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": true,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-1.5-B-0",
+      "omega": 1.5,
+      "correction_bound": 0.0,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-1.5-B-0.1",
+      "omega": 1.5,
+      "correction_bound": 0.1,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-1.5-B-0.25",
+      "omega": 1.5,
+      "correction_bound": 0.25,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-1.5-B-0.5",
+      "omega": 1.5,
+      "correction_bound": 0.5,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-1.5-B-1",
+      "omega": 1.5,
+      "correction_bound": 1.0,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": true,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-2.5-B-0",
+      "omega": 2.5,
+      "correction_bound": 0.0,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-2.5-B-0.1",
+      "omega": 2.5,
+      "correction_bound": 0.1,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-2.5-B-0.25",
+      "omega": 2.5,
+      "correction_bound": 0.25,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-2.5-B-0.5",
+      "omega": 2.5,
+      "correction_bound": 0.5,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": false,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    },
+    {
+      "name": "fixed-omega-2.5-B-1",
+      "omega": 2.5,
+      "correction_bound": 1.0,
+      "alpha_interval": [
+        0.35,
+        0.65
+      ],
+      "log_amplitude_bound": 2.302585092994046,
+      "design": [
+        32,
+        48,
+        64,
+        96,
+        128,
+        192,
+        256
+      ],
+      "stress_test": true,
+      "model": "logS=a0-(1+2alpha)log(k)+b(k/k_ref)^omega",
+      "k_reference": 3.117048960983623,
+      "parameter_names": [
+        "alpha",
+        "log_amplitude",
+        "correction"
+      ],
+      "omega_status": "fixed task coordinate",
+      "global_summary_likelihood": "simulation-estimated, not analytic"
+    }
+  ],
+  "metric_ledgers": {
+    "local_information": "effective induced Fisher / exact full effective Fisher",
+    "bayes_risk": "prior-integrated declared loss",
+    "minimax_risk": "independently maximized worst-cell declared loss"
+  },
+  "prohibited_merges": [
+    "prior RMSE divided by local 1/sqrt(I)",
+    "Le Cam separation reported as RMSE without theorem constants",
+    "prediction risk reported as representation information"
+  ]
+}
