@@ -6,7 +6,7 @@ information ceilings under structured, physically interpretable shift.**
 Independent research project — Adam Bentley. Seeded by, and now
 independent of, the `universality-discovery` physics project.
 
-## The idea in three sentences
+## The idea 
 
 In most real domains the total information available to a representation is
 unknown, so feature quality is judged only relative to downstream baselines.
