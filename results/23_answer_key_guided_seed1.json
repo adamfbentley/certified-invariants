@@ -1,0 +1,138 @@
+{
+  "experiment": "23_answer_key_guided_simulation",
+  "seed": 1,
+  "population_pretraining_worst_q": 0.9986270046637883,
+  "final_worst_q": 0.9902122166217883,
+  "robust_q_degradation": 0.008414788042000021,
+  "mean_last_100_simulation_mse": 0.8919626176357269,
+  "mean_last_100_robust_loss": -0.96481170296669,
+  "residuals_psd": true,
+  "evaluations": [
+    {
+      "alpha": 0.35,
+      "correction": -0.25,
+      "q_lower": 0.995272831186608
+    },
+    {
+      "alpha": 0.35,
+      "correction": -0.125,
+      "q_lower": 0.9945741748715085
+    },
+    {
+      "alpha": 0.35,
+      "correction": 0.0,
+      "q_lower": 0.9938069241946572
+    },
+    {
+      "alpha": 0.35,
+      "correction": 0.125,
+      "q_lower": 0.9929549444353837
+    },
+    {
+      "alpha": 0.35,
+      "correction": 0.25,
+      "q_lower": 0.9919947297971575
+    },
+    {
+      "alpha": 0.425,
+      "correction": -0.25,
+      "q_lower": 0.9994717836895581
+    },
+    {
+      "alpha": 0.425,
+      "correction": -0.125,
+      "q_lower": 0.9992194511620073
+    },
+    {
+      "alpha": 0.425,
+      "correction": 0.0,
+      "q_lower": 0.9988996672189149
+    },
+    {
+      "alpha": 0.425,
+      "correction": 0.125,
+      "q_lower": 0.9985263815434219
+    },
+    {
+      "alpha": 0.425,
+      "correction": 0.25,
+      "q_lower": 0.9981019644896103
+    },
+    {
+      "alpha": 0.5,
+      "correction": -0.25,
+      "q_lower": 0.9992627543335352
+    },
+    {
+      "alpha": 0.5,
+      "correction": -0.125,
+      "q_lower": 0.9995514207308835
+    },
+    {
+      "alpha": 0.5,
+      "correction": 0.0,
+      "q_lower": 0.9996238879933266
+    },
+    {
+      "alpha": 0.5,
+      "correction": 0.125,
+      "q_lower": 0.9995596033060681
+    },
+    {
+      "alpha": 0.5,
+      "correction": 0.25,
+      "q_lower": 0.9994072426069008
+    },
+    {
+      "alpha": 0.575,
+      "correction": -0.25,
+      "q_lower": 0.9965591828626883
+    },
+    {
+      "alpha": 0.575,
+      "correction": -0.125,
+      "q_lower": 0.9981178055556558
+    },
+    {
+      "alpha": 0.575,
+      "correction": 0.0,
+      "q_lower": 0.9989287089209994
+    },
+    {
+      "alpha": 0.575,
+      "correction": 0.125,
+      "q_lower": 0.9992812462521625
+    },
+    {
+      "alpha": 0.575,
+      "correction": 0.25,
+      "q_lower": 0.999366875742413
+    },
+    {
+      "alpha": 0.65,
+      "correction": -0.25,
+      "q_lower": 0.9902122166217883
+    },
+    {
+      "alpha": 0.65,
+      "correction": -0.125,
+      "q_lower": 0.9954861509030505
+    },
+    {
+      "alpha": 0.65,
+      "correction": 0.0,
+      "q_lower": 0.9980882264357216
+    },
+    {
+      "alpha": 0.65,
+      "correction": 0.125,
+      "q_lower": 0.9990538922670583
+    },
+    {
+      "alpha": 0.65,
+      "correction": 0.25,
+      "q_lower": 0.9991087759091417
+    }
+  ],
+  "supervision_scope": "analytic robust encoder objective plus simulated score heads"
+}

@@ -1,0 +1,142 @@
+{
+  "experiment": "25_centered_two_timescale_simulation",
+  "seed": 4,
+  "population_pretraining_worst_q": 0.9987953289478378,
+  "final_worst_q": 0.9985869635797563,
+  "robust_q_degradation": 0.00020836536808155337,
+  "maximum_population_efficient_score_oracle_mse": 0.0006738421686023344,
+  "mean_final_efficient_score_oracle_mse": 0.00034744582274295335,
+  "mean_last_100_burn_in_mse": 0.015374560593627393,
+  "mean_last_100_joint_mse": 0.0005979171209037304,
+  "mean_last_100_robust_loss": -0.9673033410310745,
+  "residuals_psd": true,
+  "evaluations": [
+    {
+      "alpha": 0.35,
+      "correction": -0.25,
+      "q_lower": 0.9992146535552504
+    },
+    {
+      "alpha": 0.35,
+      "correction": -0.125,
+      "q_lower": 0.9992084592305932
+    },
+    {
+      "alpha": 0.35,
+      "correction": 0.0,
+      "q_lower": 0.999216780473231
+    },
+    {
+      "alpha": 0.35,
+      "correction": 0.125,
+      "q_lower": 0.9992363424992989
+    },
+    {
+      "alpha": 0.35,
+      "correction": 0.25,
+      "q_lower": 0.9992635174487511
+    },
+    {
+      "alpha": 0.425,
+      "correction": -0.25,
+      "q_lower": 0.9998976181427621
+    },
+    {
+      "alpha": 0.425,
+      "correction": -0.125,
+      "q_lower": 0.999909890694611
+    },
+    {
+      "alpha": 0.425,
+      "correction": 0.0,
+      "q_lower": 0.9999093064559541
+    },
+    {
+      "alpha": 0.425,
+      "correction": 0.125,
+      "q_lower": 0.9998978942807291
+    },
+    {
+      "alpha": 0.425,
+      "correction": 0.25,
+      "q_lower": 0.9998752673741947
+    },
+    {
+      "alpha": 0.5,
+      "correction": -0.25,
+      "q_lower": 0.999254586434931
+    },
+    {
+      "alpha": 0.5,
+      "correction": -0.125,
+      "q_lower": 0.9993820086736078
+    },
+    {
+      "alpha": 0.5,
+      "correction": 0.0,
+      "q_lower": 0.9994388746996061
+    },
+    {
+      "alpha": 0.5,
+      "correction": 0.125,
+      "q_lower": 0.9994439996308356
+    },
+    {
+      "alpha": 0.5,
+      "correction": 0.25,
+      "q_lower": 0.9994064252309924
+    },
+    {
+      "alpha": 0.575,
+      "correction": -0.25,
+      "q_lower": 0.9992215638726469
+    },
+    {
+      "alpha": 0.575,
+      "correction": -0.125,
+      "q_lower": 0.9995611151905005
+    },
+    {
+      "alpha": 0.575,
+      "correction": 0.0,
+      "q_lower": 0.9997272576313768
+    },
+    {
+      "alpha": 0.575,
+      "correction": 0.125,
+      "q_lower": 0.9997992590389514
+    },
+    {
+      "alpha": 0.575,
+      "correction": 0.25,
+      "q_lower": 0.9998187024619832
+    },
+    {
+      "alpha": 0.65,
+      "correction": -0.25,
+      "q_lower": 0.9998920526528788
+    },
+    {
+      "alpha": 0.65,
+      "correction": -0.125,
+      "q_lower": 0.9999155596492398
+    },
+    {
+      "alpha": 0.65,
+      "correction": 0.0,
+      "q_lower": 0.9995042279804349
+    },
+    {
+      "alpha": 0.65,
+      "correction": 0.125,
+      "q_lower": 0.99899779985703
+    },
+    {
+      "alpha": 0.65,
+      "correction": 0.25,
+      "q_lower": 0.9985869635797563
+    }
+  ],
+  "conditioning": "exact point-wise representation centering; zero-bias heads",
+  "supervision_scope": "analytic centering and robust objective plus simulated efficient scores"
+}

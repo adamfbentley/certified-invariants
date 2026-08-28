@@ -1,5 +1,7 @@
 # Stage-1 objective and training protocol
 
+**Historical freeze note (2026-08-28):** Experiment 01 pivoted 2026-07-11; the Experiment-01 training freeze below is historical.
+
 Status: implementation specification. No Stage-1 model training begins until
 the remaining Experiment-01 summary-likelihood validation is dispositioned.
 

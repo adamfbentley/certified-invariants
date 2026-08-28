@@ -68,7 +68,9 @@ Permitted:
 - one 3D encoder is robust across correction b at fixed alpha and omega;
 - the original simulation trainer fails at 3D and 6D and passes at 9D;
 - a direct population objective produces reproducible 3D robust-subspace
-  candidates above 99.8% worst-cell q.
+  candidates above 99.8% worst-cell q;
+- a two-stage analytically supervised 3D encoder (Experiment 25) matches
+  the population worst-q bar (~0.9986); analytic supervision is required.
 
 Not permitted:
 
@@ -79,18 +81,23 @@ Not permitted:
 - a claim that nine dimensions are intrinsically required;
 - a proof that the numerical 3D candidate is globally maximin-optimal;
 - global sufficiency of the local fiducial spectral encoder;
-- a single encoder robust to free omega; omega remains a fixed task coordinate.
+- a single encoder robust to free omega; omega remains a fixed task coordinate;
+- a claim that F-18 or the simulation-only rectangle is closed; Experiment 25
+  is a different estimand.
 
 ## Highest-value next science
 
 The next scientific expansion should be selected deliberately rather than by
 continuation pressure. The strongest options are:
 
-1. translate the successful population smooth-max objective into a simulation-
-   trained encoder and verify that it closes the 3D optimization gap;
+1. DONE as a supervised translation (Experiment 25): the population
+   smooth-max objective was translated into a two-stage analytically
+   supervised 3D encoder matching the ~0.9986 worst-q bar. Remaining fork:
+   (a) own that analytic-supervision boundary in the paper, or (b) a true
+   simulation-only 3D close of F-18.
 2. derive a global or certified near-global maximin result for the 3D linear
    subspace, beyond multi-start numerical evidence;
-3. add non-Gaussian fields only after this objective translation is complete.
+3. add non-Gaussian fields only after the robust linear answer key.
 
 Sharing one encoder across omega is deferred from v0.1 because it changes the
 fixed-task estimand and reopens the nonregular-boundary convention.

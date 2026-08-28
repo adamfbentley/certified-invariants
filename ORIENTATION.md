@@ -1,5 +1,10 @@
 # Orientation — read this first
 
+**Stale as of 2026-08-28.** Live scientific status is `README.md`,
+`docs/ROADMAP.md` (execution ledger through Experiment 25), and
+`results/FAILURE_LEDGER.md`. Experiments 02-25 have run. Binder/PRH remain
+deferred.
+
 Plain-language guide to what this repo is, where it came from, and where
 everything lives. Written 2026-07-08. If you only read one doc, read this.
 

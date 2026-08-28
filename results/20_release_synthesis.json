@@ -42,16 +42,17 @@
   },
   "blockers": {
     "external_publication": [
-      "No project license has been selected or declared.",
-      "The working tree contains mixed pre-existing and project changes; a clean version-control boundary has not been authorized."
+      "MIT LICENSE is now in-tree.",
+      "literature Pass 3 remains before any novelty sentence"
     ],
     "scientific_v0.1": []
   },
   "cross_omega_shared_encoder": "deferred_estimand_expansion",
   "next_scientific_options": [
-    "translate population smooth-max subspace objective into simulation training",
+    "true simulation-only 3D close of F-18 (Exp 25 is analytically supervised, not that close)",
     "certify near-global maximin quality of the numerical 3D candidate",
-    "enter non-Gaussian extension only after robust linear answer key"
+    "enter non-Gaussian extension only after robust linear answer key",
+    "literature Pass 3: IMNN / Alsing-Wandelt / Robinson 1995 / Donoho-Liu before any novelty sentence"
   ],
   "pass": true
 }

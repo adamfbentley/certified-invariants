@@ -275,6 +275,18 @@ this file as deferred hypotheses, not current deliverables. Decision ledger:
   Experiments 18/19 diagnose simulation-training failure, not an intrinsic
   dimension cost. These are reproducible numerical candidates, not a proof of
   global maximin optimality.
+- **Experiment 23 answer-key-guided simulation: FAIL at G-23-5 MSE.** min
+  worst q 0.98562. Last-100 score MSE failed; q gates passed. Analytic robust
+  supervision is part of training; this is not a simulation-only encoder
+  result.
+- **Experiment 24 efficient-score-aligned simulation: FAIL at G-24-6/7 MSE.**
+  min worst q 0.98969. Last-100 MSE and oracle-gap failed; q gates passed.
+  Not simulation-only. Documents 3D full-score oracle MSE ~0.47, so the
+  Experiment-23 MSE gate was geometrically impossible.
+- **Experiment 25 centered two-timescale simulation: PASS.** min worst q
+  0.99859 (mean 0.99865, CV 5.8e-5), matching Experiment 22 numerically.
+  Claim boundary required: analytic centering and robust supervision are
+  part of training; this is not a simulation-only close of F-18.
 
 ## Deferred Stage 1 — Rediscovery where truth is known
 

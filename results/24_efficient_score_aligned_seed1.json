@@ -1,0 +1,185 @@
+{
+  "experiment": "24_efficient_score_aligned_simulation",
+  "seed": 1,
+  "population_pretraining_worst_q": 0.999078331757302,
+  "final_worst_q": 0.9920850237495792,
+  "robust_q_degradation": 0.006993308007722798,
+  "mean_last_100_efficient_score_mse": 0.7741923415660859,
+  "mean_last_100_robust_loss": -0.9652677792310714,
+  "max_population_full_score_oracle_mse": 0.4756166048354881,
+  "max_population_efficient_score_oracle_mse": 0.0006613455649728817,
+  "mean_final_efficient_score_oracle_mse": 0.0016173304705205949,
+  "population_oracle_mse_by_training_point": {
+    "0.35:-0.25": {
+      "full_whitened_score": 0.34354033743480344,
+      "efficient_score": 0.0006610488801939152
+    },
+    "0.35:0.25": {
+      "full_whitened_score": 0.3275101760085092,
+      "efficient_score": 0.0006613455649728817
+    },
+    "0.5:0.0": {
+      "full_whitened_score": 0.4086769835302016,
+      "efficient_score": 0.00029249675804987607
+    },
+    "0.65:-0.25": {
+      "full_whitened_score": 0.4756166048354881,
+      "efficient_score": 2.2224889480559895e-05
+    },
+    "0.65:0.25": {
+      "full_whitened_score": 0.4659133061663467,
+      "efficient_score": 0.00015360404272146688
+    }
+  },
+  "final_oracle_mse_by_training_point": {
+    "0.35:-0.25": {
+      "full_whitened_score": 0.4056409503282959,
+      "efficient_score": 0.002218957818453271
+    },
+    "0.35:0.25": {
+      "full_whitened_score": 0.38882510207766047,
+      "efficient_score": 0.0035696109743121873
+    },
+    "0.5:0.0": {
+      "full_whitened_score": 0.4668199567442059,
+      "efficient_score": 0.0005945946604939412
+    },
+    "0.65:-0.25": {
+      "full_whitened_score": 0.5321721926363019,
+      "efficient_score": 0.001084279057715909
+    },
+    "0.65:0.25": {
+      "full_whitened_score": 0.5195476419267019,
+      "efficient_score": 0.0006192098416276659
+    }
+  },
+  "residuals_psd": true,
+  "evaluations": [
+    {
+      "alpha": 0.35,
+      "correction": -0.25,
+      "q_lower": 0.9975432326553534
+    },
+    {
+      "alpha": 0.35,
+      "correction": -0.125,
+      "q_lower": 0.9970722893661134
+    },
+    {
+      "alpha": 0.35,
+      "correction": 0.0,
+      "q_lower": 0.9965281200137321
+    },
+    {
+      "alpha": 0.35,
+      "correction": 0.125,
+      "q_lower": 0.995919084733049
+    },
+    {
+      "alpha": 0.35,
+      "correction": 0.25,
+      "q_lower": 0.9952468993049665
+    },
+    {
+      "alpha": 0.425,
+      "correction": -0.25,
+      "q_lower": 0.9992062441532178
+    },
+    {
+      "alpha": 0.425,
+      "correction": -0.125,
+      "q_lower": 0.9991386731675325
+    },
+    {
+      "alpha": 0.425,
+      "correction": 0.0,
+      "q_lower": 0.9989382485890715
+    },
+    {
+      "alpha": 0.425,
+      "correction": 0.125,
+      "q_lower": 0.9986395563343049
+    },
+    {
+      "alpha": 0.425,
+      "correction": 0.25,
+      "q_lower": 0.9982647801894872
+    },
+    {
+      "alpha": 0.5,
+      "correction": -0.25,
+      "q_lower": 0.9979998541299476
+    },
+    {
+      "alpha": 0.5,
+      "correction": -0.125,
+      "q_lower": 0.9985291972413728
+    },
+    {
+      "alpha": 0.5,
+      "correction": 0.0,
+      "q_lower": 0.9987484415546314
+    },
+    {
+      "alpha": 0.5,
+      "correction": 0.125,
+      "q_lower": 0.9987492075770656
+    },
+    {
+      "alpha": 0.5,
+      "correction": 0.25,
+      "q_lower": 0.9985933246184213
+    },
+    {
+      "alpha": 0.575,
+      "correction": -0.25,
+      "q_lower": 0.9957848280135095
+    },
+    {
+      "alpha": 0.575,
+      "correction": -0.125,
+      "q_lower": 0.9975070359320682
+    },
+    {
+      "alpha": 0.575,
+      "correction": 0.0,
+      "q_lower": 0.9984800808851693
+    },
+    {
+      "alpha": 0.575,
+      "correction": 0.125,
+      "q_lower": 0.9989614403208554
+    },
+    {
+      "alpha": 0.575,
+      "correction": 0.25,
+      "q_lower": 0.9991219671261269
+    },
+    {
+      "alpha": 0.65,
+      "correction": -0.25,
+      "q_lower": 0.9920850237495792
+    },
+    {
+      "alpha": 0.65,
+      "correction": -0.125,
+      "q_lower": 0.996212389128473
+    },
+    {
+      "alpha": 0.65,
+      "correction": 0.0,
+      "q_lower": 0.998254568370587
+    },
+    {
+      "alpha": 0.65,
+      "correction": 0.125,
+      "q_lower": 0.9990670785108912
+    },
+    {
+      "alpha": 0.65,
+      "correction": 0.25,
+      "q_lower": 0.9992169333694646
+    }
+  ],
+  "supervision_scope": "analytic robust encoder objective plus simulated efficient scores"
+}

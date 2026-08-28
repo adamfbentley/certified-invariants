@@ -1,0 +1,759 @@
+{
+  "experiment": "25_centered_two_timescale_simulation_aggregate",
+  "records": [
+    {
+      "experiment": "25_centered_two_timescale_simulation",
+      "seed": 0,
+      "population_pretraining_worst_q": 0.9991128618059775,
+      "final_worst_q": 0.9987453981931738,
+      "robust_q_degradation": 0.000367463612803709,
+      "maximum_population_efficient_score_oracle_mse": 0.0006700381392579224,
+      "mean_final_efficient_score_oracle_mse": 0.0003364982534583838,
+      "mean_last_100_burn_in_mse": 0.014182537603192031,
+      "mean_last_100_joint_mse": 0.0004806269842083566,
+      "mean_last_100_robust_loss": -0.967303494811058,
+      "residuals_psd": true,
+      "evaluations": [
+        {
+          "alpha": 0.35,
+          "correction": -0.25,
+          "q_lower": 0.9992448560936281
+        },
+        {
+          "alpha": 0.35,
+          "correction": -0.125,
+          "q_lower": 0.9992429824128712
+        },
+        {
+          "alpha": 0.35,
+          "correction": 0.0,
+          "q_lower": 0.9992546478711152
+        },
+        {
+          "alpha": 0.35,
+          "correction": 0.125,
+          "q_lower": 0.9992765953723703
+        },
+        {
+          "alpha": 0.35,
+          "correction": 0.25,
+          "q_lower": 0.9993053228135612
+        },
+        {
+          "alpha": 0.425,
+          "correction": -0.25,
+          "q_lower": 0.9998880139425805
+        },
+        {
+          "alpha": 0.425,
+          "correction": -0.125,
+          "q_lower": 0.9998983607168679
+        },
+        {
+          "alpha": 0.425,
+          "correction": 0.0,
+          "q_lower": 0.9998951578854244
+        },
+        {
+          "alpha": 0.425,
+          "correction": 0.125,
+          "q_lower": 0.999879943071146
+        },
+        {
+          "alpha": 0.425,
+          "correction": 0.25,
+          "q_lower": 0.9998521620783465
+        },
+        {
+          "alpha": 0.5,
+          "correction": -0.25,
+          "q_lower": 0.9992182863919726
+        },
+        {
+          "alpha": 0.5,
+          "correction": -0.125,
+          "q_lower": 0.9993341798272904
+        },
+        {
+          "alpha": 0.5,
+          "correction": 0.0,
+          "q_lower": 0.999381261159882
+        },
+        {
+          "alpha": 0.5,
+          "correction": 0.125,
+          "q_lower": 0.9993760389422677
+        },
+        {
+          "alpha": 0.5,
+          "correction": 0.25,
+          "q_lower": 0.9993262590245686
+        },
+        {
+          "alpha": 0.575,
+          "correction": -0.25,
+          "q_lower": 0.999213710480431
+        },
+        {
+          "alpha": 0.575,
+          "correction": -0.125,
+          "q_lower": 0.9995315653504173
+        },
+        {
+          "alpha": 0.575,
+          "correction": 0.0,
+          "q_lower": 0.9996889573577983
+        },
+        {
+          "alpha": 0.575,
+          "correction": 0.125,
+          "q_lower": 0.9997558311381467
+        },
+        {
+          "alpha": 0.575,
+          "correction": 0.25,
+          "q_lower": 0.9997679971882312
+        },
+        {
+          "alpha": 0.65,
+          "correction": -0.25,
+          "q_lower": 0.9999218602574654
+        },
+        {
+          "alpha": 0.65,
+          "correction": -0.125,
+          "q_lower": 0.9999093726442077
+        },
+        {
+          "alpha": 0.65,
+          "correction": 0.0,
+          "q_lower": 0.999531184422333
+        },
+        {
+          "alpha": 0.65,
+          "correction": 0.125,
+          "q_lower": 0.9990881918201284
+        },
+        {
+          "alpha": 0.65,
+          "correction": 0.25,
+          "q_lower": 0.9987453981931738
+        }
+      ],
+      "conditioning": "exact point-wise representation centering; zero-bias heads",
+      "supervision_scope": "analytic centering and robust objective plus simulated efficient scores"
+    },
+    {
+      "experiment": "25_centered_two_timescale_simulation",
+      "seed": 1,
+      "population_pretraining_worst_q": 0.9986182618596635,
+      "final_worst_q": 0.9986510629313663,
+      "robust_q_degradation": -3.280107170278157e-05,
+      "maximum_population_efficient_score_oracle_mse": 0.0006420136704885504,
+      "mean_final_efficient_score_oracle_mse": 0.0003598593225417446,
+      "mean_last_100_burn_in_mse": 0.01554064720403403,
+      "mean_last_100_joint_mse": 0.0005837100138887763,
+      "mean_last_100_robust_loss": -0.9673036003112793,
+      "residuals_psd": true,
+      "evaluations": [
+        {
+          "alpha": 0.35,
+          "correction": -0.25,
+          "q_lower": 0.9991849009035157
+        },
+        {
+          "alpha": 0.35,
+          "correction": -0.125,
+          "q_lower": 0.9991778448764451
+        },
+        {
+          "alpha": 0.35,
+          "correction": 0.0,
+          "q_lower": 0.9991855617867081
+        },
+        {
+          "alpha": 0.35,
+          "correction": 0.125,
+          "q_lower": 0.9992047021656145
+        },
+        {
+          "alpha": 0.35,
+          "correction": 0.25,
+          "q_lower": 0.9992316069726939
+        },
+        {
+          "alpha": 0.425,
+          "correction": -0.25,
+          "q_lower": 0.9998980453630137
+        },
+        {
+          "alpha": 0.425,
+          "correction": -0.125,
+          "q_lower": 0.9999098657249444
+        },
+        {
+          "alpha": 0.425,
+          "correction": 0.0,
+          "q_lower": 0.9999088870040479
+        },
+        {
+          "alpha": 0.425,
+          "correction": 0.125,
+          "q_lower": 0.999897037305792
+        },
+        {
+          "alpha": 0.425,
+          "correction": 0.25,
+          "q_lower": 0.9998738788962911
+        },
+        {
+          "alpha": 0.5,
+          "correction": -0.25,
+          "q_lower": 0.9992571393246344
+        },
+        {
+          "alpha": 0.5,
+          "correction": -0.125,
+          "q_lower": 0.9993865812355528
+        },
+        {
+          "alpha": 0.5,
+          "correction": 0.0,
+          "q_lower": 0.9994449686727486
+        },
+        {
+          "alpha": 0.5,
+          "correction": 0.125,
+          "q_lower": 0.9994511585366396
+        },
+        {
+          "alpha": 0.5,
+          "correction": 0.25,
+          "q_lower": 0.999414221335602
+        },
+        {
+          "alpha": 0.575,
+          "correction": -0.25,
+          "q_lower": 0.9991964845919956
+        },
+        {
+          "alpha": 0.575,
+          "correction": -0.125,
+          "q_lower": 0.9995456315213426
+        },
+        {
+          "alpha": 0.575,
+          "correction": 0.0,
+          "q_lower": 0.9997176741277061
+        },
+        {
+          "alpha": 0.575,
+          "correction": 0.125,
+          "q_lower": 0.9997929034075537
+        },
+        {
+          "alpha": 0.575,
+          "correction": 0.25,
+          "q_lower": 0.9998137163675558
+        },
+        {
+          "alpha": 0.65,
+          "correction": -0.25,
+          "q_lower": 0.999864921194218
+        },
+        {
+          "alpha": 0.65,
+          "correction": -0.125,
+          "q_lower": 0.9999362219742596
+        },
+        {
+          "alpha": 0.65,
+          "correction": 0.0,
+          "q_lower": 0.999553106564081
+        },
+        {
+          "alpha": 0.65,
+          "correction": 0.125,
+          "q_lower": 0.9990597573689795
+        },
+        {
+          "alpha": 0.65,
+          "correction": 0.25,
+          "q_lower": 0.9986510629313663
+        }
+      ],
+      "conditioning": "exact point-wise representation centering; zero-bias heads",
+      "supervision_scope": "analytic centering and robust objective plus simulated efficient scores"
+    },
+    {
+      "experiment": "25_centered_two_timescale_simulation",
+      "seed": 2,
+      "population_pretraining_worst_q": 0.998644931621266,
+      "final_worst_q": 0.9986326751737813,
+      "robust_q_degradation": 1.2256447484704225e-05,
+      "maximum_population_efficient_score_oracle_mse": 0.0006722952671297522,
+      "mean_final_efficient_score_oracle_mse": 0.00034126239937317673,
+      "mean_last_100_burn_in_mse": 0.01518068767618388,
+      "mean_last_100_joint_mse": 0.0005144245387054979,
+      "mean_last_100_robust_loss": -0.967305663228035,
+      "residuals_psd": true,
+      "evaluations": [
+        {
+          "alpha": 0.35,
+          "correction": -0.25,
+          "q_lower": 0.9992417532488935
+        },
+        {
+          "alpha": 0.35,
+          "correction": -0.125,
+          "q_lower": 0.9992362460240785
+        },
+        {
+          "alpha": 0.35,
+          "correction": 0.0,
+          "q_lower": 0.9992446223558146
+        },
+        {
+          "alpha": 0.35,
+          "correction": 0.125,
+          "q_lower": 0.9992636708417062
+        },
+        {
+          "alpha": 0.35,
+          "correction": 0.25,
+          "q_lower": 0.999289822359423
+        },
+        {
+          "alpha": 0.425,
+          "correction": -0.25,
+          "q_lower": 0.9998866135740431
+        },
+        {
+          "alpha": 0.425,
+          "correction": -0.125,
+          "q_lower": 0.9998990215414197
+        },
+        {
+          "alpha": 0.425,
+          "correction": 0.0,
+          "q_lower": 0.9998978149561677
+        },
+        {
+          "alpha": 0.425,
+          "correction": 0.125,
+          "q_lower": 0.9998850405076096
+        },
+        {
+          "alpha": 0.425,
+          "correction": 0.25,
+          "q_lower": 0.9998603368424729
+        },
+        {
+          "alpha": 0.5,
+          "correction": -0.25,
+          "q_lower": 0.9992279019971586
+        },
+        {
+          "alpha": 0.5,
+          "correction": -0.125,
+          "q_lower": 0.9993548203212389
+        },
+        {
+          "alpha": 0.5,
+          "correction": 0.0,
+          "q_lower": 0.9994106503335655
+        },
+        {
+          "alpha": 0.5,
+          "correction": 0.125,
+          "q_lower": 0.9994140104280376
+        },
+        {
+          "alpha": 0.5,
+          "correction": 0.25,
+          "q_lower": 0.9993738405598497
+        },
+        {
+          "alpha": 0.575,
+          "correction": -0.25,
+          "q_lower": 0.9992010727527924
+        },
+        {
+          "alpha": 0.575,
+          "correction": -0.125,
+          "q_lower": 0.9995398676032393
+        },
+        {
+          "alpha": 0.575,
+          "correction": 0.0,
+          "q_lower": 0.9997063157391395
+        },
+        {
+          "alpha": 0.575,
+          "correction": 0.125,
+          "q_lower": 0.9997783932754419
+        },
+        {
+          "alpha": 0.575,
+          "correction": 0.25,
+          "q_lower": 0.9997968951146982
+        },
+        {
+          "alpha": 0.65,
+          "correction": -0.25,
+          "q_lower": 0.9998927392929803
+        },
+        {
+          "alpha": 0.65,
+          "correction": -0.125,
+          "q_lower": 0.999917580388559
+        },
+        {
+          "alpha": 0.65,
+          "correction": 0.0,
+          "q_lower": 0.9995182710317938
+        },
+        {
+          "alpha": 0.65,
+          "correction": 0.125,
+          "q_lower": 0.9990278768904439
+        },
+        {
+          "alpha": 0.65,
+          "correction": 0.25,
+          "q_lower": 0.9986326751737813
+        }
+      ],
+      "conditioning": "exact point-wise representation centering; zero-bias heads",
+      "supervision_scope": "analytic centering and robust objective plus simulated efficient scores"
+    },
+    {
+      "experiment": "25_centered_two_timescale_simulation",
+      "seed": 3,
+      "population_pretraining_worst_q": 0.9979399088881846,
+      "final_worst_q": 0.9986404986402398,
+      "robust_q_degradation": -0.0007005897520552251,
+      "maximum_population_efficient_score_oracle_mse": 0.0007697620833211349,
+      "mean_final_efficient_score_oracle_mse": 0.0003483350640607785,
+      "mean_last_100_burn_in_mse": 0.016975883636623623,
+      "mean_last_100_joint_mse": 0.0005660649831406772,
+      "mean_last_100_robust_loss": -0.9673033857345581,
+      "residuals_psd": true,
+      "evaluations": [
+        {
+          "alpha": 0.35,
+          "correction": -0.25,
+          "q_lower": 0.9992236262466135
+        },
+        {
+          "alpha": 0.35,
+          "correction": -0.125,
+          "q_lower": 0.9992153757639793
+        },
+        {
+          "alpha": 0.35,
+          "correction": 0.0,
+          "q_lower": 0.9992211461262307
+        },
+        {
+          "alpha": 0.35,
+          "correction": 0.125,
+          "q_lower": 0.9992376744637668
+        },
+        {
+          "alpha": 0.35,
+          "correction": 0.25,
+          "q_lower": 0.999261321067278
+        },
+        {
+          "alpha": 0.425,
+          "correction": -0.25,
+          "q_lower": 0.9998874358962505
+        },
+        {
+          "alpha": 0.425,
+          "correction": -0.125,
+          "q_lower": 0.9999002049703709
+        },
+        {
+          "alpha": 0.425,
+          "correction": 0.0,
+          "q_lower": 0.9998993951284506
+        },
+        {
+          "alpha": 0.425,
+          "correction": 0.125,
+          "q_lower": 0.9998871826043639
+        },
+        {
+          "alpha": 0.425,
+          "correction": 0.25,
+          "q_lower": 0.9998632861592196
+        },
+        {
+          "alpha": 0.5,
+          "correction": -0.25,
+          "q_lower": 0.9992314085388669
+        },
+        {
+          "alpha": 0.5,
+          "correction": -0.125,
+          "q_lower": 0.9993627719169721
+        },
+        {
+          "alpha": 0.5,
+          "correction": 0.0,
+          "q_lower": 0.999421974719345
+        },
+        {
+          "alpha": 0.5,
+          "correction": 0.125,
+          "q_lower": 0.9994282551240523
+        },
+        {
+          "alpha": 0.5,
+          "correction": 0.25,
+          "q_lower": 0.999390960167485
+        },
+        {
+          "alpha": 0.575,
+          "correction": -0.25,
+          "q_lower": 0.9991917546138047
+        },
+        {
+          "alpha": 0.575,
+          "correction": -0.125,
+          "q_lower": 0.9995422860842567
+        },
+        {
+          "alpha": 0.575,
+          "correction": 0.0,
+          "q_lower": 0.9997151554637697
+        },
+        {
+          "alpha": 0.575,
+          "correction": 0.125,
+          "q_lower": 0.9997908662102541
+        },
+        {
+          "alpha": 0.575,
+          "correction": 0.25,
+          "q_lower": 0.9998119228568633
+        },
+        {
+          "alpha": 0.65,
+          "correction": -0.25,
+          "q_lower": 0.9998778582624026
+        },
+        {
+          "alpha": 0.65,
+          "correction": -0.125,
+          "q_lower": 0.999934767331979
+        },
+        {
+          "alpha": 0.65,
+          "correction": 0.0,
+          "q_lower": 0.9995436220094253
+        },
+        {
+          "alpha": 0.65,
+          "correction": 0.125,
+          "q_lower": 0.9990476759993491
+        },
+        {
+          "alpha": 0.65,
+          "correction": 0.25,
+          "q_lower": 0.9986404986402398
+        }
+      ],
+      "conditioning": "exact point-wise representation centering; zero-bias heads",
+      "supervision_scope": "analytic centering and robust objective plus simulated efficient scores"
+    },
+    {
+      "experiment": "25_centered_two_timescale_simulation",
+      "seed": 4,
+      "population_pretraining_worst_q": 0.9987953289478378,
+      "final_worst_q": 0.9985869635797563,
+      "robust_q_degradation": 0.00020836536808155337,
+      "maximum_population_efficient_score_oracle_mse": 0.0006738421686023344,
+      "mean_final_efficient_score_oracle_mse": 0.00034744582274295335,
+      "mean_last_100_burn_in_mse": 0.015374560593627393,
+      "mean_last_100_joint_mse": 0.0005979171209037304,
+      "mean_last_100_robust_loss": -0.9673033410310745,
+      "residuals_psd": true,
+      "evaluations": [
+        {
+          "alpha": 0.35,
+          "correction": -0.25,
+          "q_lower": 0.9992146535552504
+        },
+        {
+          "alpha": 0.35,
+          "correction": -0.125,
+          "q_lower": 0.9992084592305932
+        },
+        {
+          "alpha": 0.35,
+          "correction": 0.0,
+          "q_lower": 0.999216780473231
+        },
+        {
+          "alpha": 0.35,
+          "correction": 0.125,
+          "q_lower": 0.9992363424992989
+        },
+        {
+          "alpha": 0.35,
+          "correction": 0.25,
+          "q_lower": 0.9992635174487511
+        },
+        {
+          "alpha": 0.425,
+          "correction": -0.25,
+          "q_lower": 0.9998976181427621
+        },
+        {
+          "alpha": 0.425,
+          "correction": -0.125,
+          "q_lower": 0.999909890694611
+        },
+        {
+          "alpha": 0.425,
+          "correction": 0.0,
+          "q_lower": 0.9999093064559541
+        },
+        {
+          "alpha": 0.425,
+          "correction": 0.125,
+          "q_lower": 0.9998978942807291
+        },
+        {
+          "alpha": 0.425,
+          "correction": 0.25,
+          "q_lower": 0.9998752673741947
+        },
+        {
+          "alpha": 0.5,
+          "correction": -0.25,
+          "q_lower": 0.999254586434931
+        },
+        {
+          "alpha": 0.5,
+          "correction": -0.125,
+          "q_lower": 0.9993820086736078
+        },
+        {
+          "alpha": 0.5,
+          "correction": 0.0,
+          "q_lower": 0.9994388746996061
+        },
+        {
+          "alpha": 0.5,
+          "correction": 0.125,
+          "q_lower": 0.9994439996308356
+        },
+        {
+          "alpha": 0.5,
+          "correction": 0.25,
+          "q_lower": 0.9994064252309924
+        },
+        {
+          "alpha": 0.575,
+          "correction": -0.25,
+          "q_lower": 0.9992215638726469
+        },
+        {
+          "alpha": 0.575,
+          "correction": -0.125,
+          "q_lower": 0.9995611151905005
+        },
+        {
+          "alpha": 0.575,
+          "correction": 0.0,
+          "q_lower": 0.9997272576313768
+        },
+        {
+          "alpha": 0.575,
+          "correction": 0.125,
+          "q_lower": 0.9997992590389514
+        },
+        {
+          "alpha": 0.575,
+          "correction": 0.25,
+          "q_lower": 0.9998187024619832
+        },
+        {
+          "alpha": 0.65,
+          "correction": -0.25,
+          "q_lower": 0.9998920526528788
+        },
+        {
+          "alpha": 0.65,
+          "correction": -0.125,
+          "q_lower": 0.9999155596492398
+        },
+        {
+          "alpha": 0.65,
+          "correction": 0.0,
+          "q_lower": 0.9995042279804349
+        },
+        {
+          "alpha": 0.65,
+          "correction": 0.125,
+          "q_lower": 0.99899779985703
+        },
+        {
+          "alpha": 0.65,
+          "correction": 0.25,
+          "q_lower": 0.9985869635797563
+        }
+      ],
+      "conditioning": "exact point-wise representation centering; zero-bias heads",
+      "supervision_scope": "analytic centering and robust objective plus simulated efficient scores"
+    }
+  ],
+  "mean_final_worst_q": 0.9986513197036635,
+  "minimum_final_worst_q": 0.9985869635797563,
+  "final_worst_q_cv": 5.808103249389425e-05,
+  "gates": {
+    "G-25-1": {
+      "pass": true,
+      "criterion": "five finite centered two-timescale runs"
+    },
+    "G-25-2": {
+      "pass": true,
+      "criterion": "population answer keys have efficient-score oracle MSE below 0.05"
+    },
+    "G-25-3": {
+      "pass": true,
+      "criterion": "every centered head burn-in reaches MSE below 0.05"
+    },
+    "G-25-4": {
+      "pass": true,
+      "criterion": "every final joint normalized efficient-score MSE is below 0.05"
+    },
+    "G-25-5": {
+      "pass": true,
+      "criterion": "observed joint MSE is within 0.03 of the final oracle floor"
+    },
+    "G-25-6": {
+      "pass": true,
+      "criterion": "every final 3D encoder has worst q lower >=0.98"
+    },
+    "G-25-7": {
+      "pass": true,
+      "criterion": "all exact Fisher residuals are PSD"
+    },
+    "G-25-8": {
+      "pass": true,
+      "criterion": "simulation stage degrades worst q by at most 0.02"
+    },
+    "G-25-9": {
+      "pass": true,
+      "criterion": "final worst-q seed CV is below 1%"
+    }
+  },
+  "pass": true,
+  "disposition": "centered_two_timescale_translation_succeeds",
+  "claim_boundary": "not simulation-only; analytic centering and robust supervision are required"
+}
