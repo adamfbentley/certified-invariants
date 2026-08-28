@@ -1,0 +1,20 @@
+{
+  "protocol": "26_simulation_only_3d_close",
+  "signed": true,
+  "signer": "CI certificates",
+  "signature": "G-26-0 signed 2026-08-28 NZST; Q1=false (random Linear init only; score-weight SVD is analytic leakage at init); Q2=efficient_score_mse; Q3=true; Q4=true. Success does not rewrite F-18.",
+  "answers": {
+    "Q1_svd_init_allowed": false,
+    "Q2_sim_loss": "efficient_score_mse",
+    "Q3_population_q_and_centering_forbidden": true,
+    "Q4_g26_2_5_vs_g26_6_split_confirmed": true
+  },
+  "rationale": {
+    "Q1": "Score-weight SVD of the pooled reference-normalized score operator is an analytic population object. Using it as init is leakage at t=0, not simulation-only. Random nn.Linear init only (same class as Exp 18). Exp-22 optimized subspace remains forbidden either way.",
+    "Q2": "Simulated efficient-score MSE only. simulated_smooth_max_q and either are rejected: a q-hat from batch second moments still targets the population certificate during training.",
+    "Q3": "No encode(fields)-encoder(mean_feature), no ratio-1 mean-feature intercept, no q_values/logsumexp robust loss in the training loop.",
+    "Q4": "G-26-2..5 close the original F-18 rectangle gates; G-26-6 is optional population-bar match at 0.998022. Neither rewrites the F-18 FAIL row."
+  },
+  "do_not_run": true,
+  "do_not_run_reason": "CoS 2026-08-28: next is the workshop draft; do not run Exp 26. Signoff unblocks G-26-0 only."
+}

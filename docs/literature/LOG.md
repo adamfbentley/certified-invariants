@@ -105,3 +105,56 @@ Repositioning outcome:
 
 Limitations: arXiv/web coverage, English queries, targeted rather than
 systematic review. No novelty/priority claim is authorized by this pass.
+
+## Pass 3 — 2026-08-28 (workshop / short methods note)
+
+Targeted read of four assigned neighbours for the methods-note
+related-work opening. Queries + retrieval attempts (2026-08-28):
+
+1. exact arXiv lookup `1802.03537` (IMNN) — PDF retrieved
+2. exact arXiv lookup `1903.01473` (Alsing–Wandelt) — PDF retrieved, **full text**
+3. `Robinson 1995 Gaussian semiparametric estimation long range dependence local Whittle PDF`
+4. Project Euclid `10.1214/aos/1176324317` — Open Access; curl blocked by Incapsula WAF, browser PDF download succeeded
+5. LSE eprints `https://researchonline.lse.ac.uk/id/eprint/1120/` (`full_text_status: none`)
+6. `Donoho Liu 1991 Geometrizing rates of convergence II` — author reprint retrieved
+   from `https://web.stanford.edu/dept/statistics/cgi-bin/donoho/wp-content/uploads/2018/08/GeoII.pdf`
+
+Read/verification actions:
+
+- IMNN (1802.03537) full text: READ. Occupies average-case Fisher
+  maximisation of learned summaries. See `overlap_1802.03537.md`.
+- Alsing & Wandelt (1903.01473) **full text**: READ. Eq. (11) is the
+  efficient-score / Schur projection used as LFI compression under a
+  sampled prior. Closest score-geometry predecessor. See
+  `overlap_1903.01473.md`.
+- Donoho & Liu (1991) Geometrizing rates II: READ (method + main
+  theorems; OCR of scanned author reprint pp. 633–638). Hellinger
+  modulus and hardest two-point subproblem. See
+  `overlap_donoho_liu_1991.md`.
+- Robinson (1995) local Whittle, *Ann. Statist.* 23(5) 1630–1661:
+  **READ** (full 32-page IMS scan). Theorems 1–2: consistency without
+  Gaussianity; \(\sqrt{m}(\hat H-H_0)\to N(0,1/4)\). See
+  `overlap_robinson_1995.md`. Project Euclid is Open Access (no login);
+  curl was WAF-blocked, browser downloaded the same 32-page IMS scan.
+
+Repositioning outcome (workshop note):
+
+- **UNCHANGED:** broad exact-ceiling GRF/learned-summary priority stays
+  retired (TopoFisher). Related-work paragraph 1 is TopoFisher.
+- **SHARPENED, STILL UNCLAIMED AS FIRST:** Alsing–Wandelt Eq. (11) is
+  the occupied efficient-score projection. CI uses a related object as
+  a frozen-representation certificate against exact \(I_{\mathrm{eff},X}\),
+  under a declared physics-derived shift, with separate local / Bayes /
+  Le Cam ledgers and strict failure gates. That combination was not
+  found in this targeted pass either.
+- **IMPORTED, NOT CLAIMED:** Robinson local Whittle (baseline; now READ)
+  and Donoho–Liu modulus (geometry of the minimax ledger).
+
+NOT-FOUND statement: the combination in the live contribution map was
+not found among these four reads. This pass is still targeted, not a
+systematic citation-graph review. **No priority language is authorized.**
+
+Limitations: four assigned papers only; English; no Semantic Scholar
+graph walk. Assigned Pass 3 reads are complete. CoS owns
+`external_publication_ready`; this pass still does not authorize
+priority language.

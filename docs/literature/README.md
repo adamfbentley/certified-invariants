@@ -27,13 +27,17 @@ specific queries — this index is the map, not the pass.
 ## 2. Learned summary statistics / SBI (the occupied neighbours)
 
 - [Automatic physical inference with information maximising neural networks](https://arxiv.org/abs/1802.03537) —
-  Charnock, Lavaux & Wandelt, arXiv 1802.03537. UNREAD. The canonical
-  IMNN: maximise Fisher information of learned summaries. Average-case,
-  no declared nuisance class. The primary out-positioning target.
+  Charnock, Lavaux & Wandelt, arXiv 1802.03537. READ 2026-08-28 — see
+  [overlap_1802.03537.md](overlap_1802.03537.md). Canonical IMNN:
+  maximise Fisher information of learned summaries. Average-case, no
+  declared nuisance class. Occupied method line; not a claim collision
+  on the live nuisance-adjusted certificate.
 - [Nuisance hardened data compression for fast likelihood-free inference](https://arxiv.org/abs/1903.01473) —
-  Alsing & Wandelt, arXiv 1903.01473. UNREAD. Projects out nuisances
-  under a sampled prior — the closest thing to robustness in this line;
-  still marginalisation, not minimax. Must cite and out-position.
+  Alsing & Wandelt, arXiv 1903.01473. READ 2026-08-28 (full text) — see
+  [overlap_1903.01473.md](overlap_1903.01473.md). Eq. (11) is the
+  efficient-score / Schur projection used as LFI compression under a
+  sampled prior. Closest score-geometry predecessor; still
+  marginalisation, not minimax. Must cite; do not claim the projection.
 - [INFERNO: Inference-Aware Neural Optimisation](https://arxiv.org/abs/1806.04743) —
   de Castro & Dorigo, arXiv 1806.04743. UNREAD. Summaries minimising
   expected posterior uncertainty accounting for nuisances (HEP line).
@@ -149,7 +153,8 @@ baseline.
 - Robinson (1995), *Gaussian semiparametric estimation of long range
   dependence*, Ann. Statist. — the local Whittle estimator; the classical
   optimal summary for this problem and the mandatory Stage-1.2 baseline.
-  UNREAD. Follow the citation trail for corrections-to-scaling robustness
+  READ 2026-08-28 — see [overlap_robinson_1995.md](overlap_robinson_1995.md).
+  Cite as the named Stage-1.2 baseline; do not claim the estimator. Follow the citation trail for corrections-to-scaling robustness
   work in the long-memory literature.
 - Pinsker's theorem / Efromovich–Pinsker adaptation / Lepski's method —
   sharp-constant minimax and adaptation theory for Gaussian sequence
@@ -168,7 +173,8 @@ baseline.
 - Functional-minimax canon (replaces the Pinsker framing per
   SCORE_GEOMETRY_II §2.2 — all UNREAD, model-knowledge-grade):
   Koshevnik–Levit; Ibragimov–Khasminskii; Donoho–Liu ("Geometrizing
-  rates of convergence") and Donoho (1994, hardest 1-d subproblem);
+  rates of convergence") READ 2026-08-28 (II, method/theorems; see
+  [overlap_donoho_liu_1991.md](overlap_donoho_liu_1991.md)) and Donoho (1994, hardest 1-d subproblem);
   Cai–Low (functionals); Golubev–Nussbaum–Zhou (2010, asymptotic
   equivalence of spectral density estimation to white noise on the
   log-spectrum — the license for the sequence-model identity).
@@ -207,6 +213,16 @@ Reviewers will name these; the proposal should too.
   Hyvärinen et al.): "identifiability" there means recoverability of
   latents up to equivalence, NOT information certificates — but the line
   owns the word; disambiguate explicitly in any write-up.
+
+## Gap status after the 2026-08-28 Pass 3 (workshop reads)
+
+IMNN and Alsing–Wandelt are now READ in full. Alsing–Wandelt Eq. (11)
+occupies the efficient-score projection as LFI compression under a
+sampled prior. Donoho–Liu (1991) II is READ for the modulus / hardest
+two-point geometry of the minimax ledger. Robinson (1995) is now READ. The live combination (declared physics-derived shift,
+nuisance-adjusted conditional-score certificates, unmerged local/Bayes/
+minimax ledgers, exact KL/Le Cam floors, strict failure gates) was not
+found. No priority claim is authorized.
 
 ## Gap status after the 2026-07-11 targeted pass
 
